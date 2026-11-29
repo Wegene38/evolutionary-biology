@@ -298,6 +298,14 @@
 | 平衡多态 | balanced polymorphism | 由选择维持在稳定中间频率上的多态 | [Day 026](lessons/week04/day026-dominance-overdominance.md) |
 | 分离负荷 | segregational load | 杂合子优势下因孟德尔分离不断产生纯合子而导致的平均适合度降低 | [Day 026](lessons/week04/day026-dominance-overdominance.md) |
 | 低显性 | underdominance | 杂合子的适合度低于两种纯合子，导致不稳定平衡 | [Day 026](lessons/week04/day026-dominance-overdominance.md) |
+| 平衡选择 | balancing selection | 维持而非消除遗传变异的各类选择的统称 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 频率依赖选择 | frequency-dependent selection | 基因型的适合度取决于基因型频率的选择 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 负频率依赖选择 | negative frequency-dependent selection | 稀有类型具有适合度优势的频率依赖选择，可以维持多态 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 自交不亲和 | self-incompatibility | 植物中阻止自身或携带相同 S 等位基因的花粉受精的机制 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 软选择 | soft selection | 各生境对下一代的贡献比例固定、与其中个体的适合度无关的选择 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 硬选择 | hard selection | 各生境对下一代的贡献与其中个体的总适合度成正比的选择 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 几何平均适合度 | geometric mean fitness | 适合度逐代波动时决定长期频率变化的平均适合度 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 跨物种多态 | trans-species polymorphism | 早于物种分化而存在、并在多个物种中都被维持的多态 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
 
 ## 三 表型进化与适应
 

@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 26,
-  "last_updated": "2026-11-28",
+  "last_completed_day": 27,
+  "last_updated": "2026-11-29",
   "history": [
     {
       "day": 1,
@@ -136,6 +136,11 @@
       "day": 26,
       "date": "2026-11-28",
       "file": "lessons/week04/day026-dominance-overdominance.md"
+    },
+    {
+      "day": 27,
+      "date": "2026-11-29",
+      "file": "lessons/week04/day027-frequency-dependent-fluctuating-selection.md"
     }
   ]
 }

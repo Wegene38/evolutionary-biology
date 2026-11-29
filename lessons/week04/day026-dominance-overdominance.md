@@ -159,4 +159,4 @@ $\frac{st}{s + t}$ 称为**分离负荷**（segregational load），即群体平
 
 ---
 
-**上一讲** [Day 025 · 自然选择 I：单位点选择模型](day025-single-locus-selection.md) ｜ **下一讲** Day 027 · 自然选择 III：频率依赖、波动选择与多态维持
+**上一讲** [Day 025 · 自然选择 I：单位点选择模型](day025-single-locus-selection.md) ｜ **下一讲** [Day 027 · 自然选择 III：频率依赖、波动选择与多态维持](day027-frequency-dependent-fluctuating-selection.md)
