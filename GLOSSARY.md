@@ -306,6 +306,7 @@
 | 硬选择 | hard selection | 各生境对下一代的贡献与其中个体的总适合度成正比的选择 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
 | 几何平均适合度 | geometric mean fitness | 适合度逐代波动时决定长期频率变化的平均适合度 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
 | 跨物种多态 | trans-species polymorphism | 早于物种分化而存在、并在多个物种中都被维持的多态 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
+| 蛋白质电泳 | protein electrophoresis | 依据蛋白质在凝胶中迁移速率的差异检测改变电荷的氨基酸变异的方法，20 世纪 60 年代起用于估计自然群体的遗传变异 | [Day 028](lessons/week04/day028-week04-review.md) |
 
 ## 三 表型进化与适应
 

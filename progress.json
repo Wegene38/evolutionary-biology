@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 27,
-  "last_updated": "2026-11-29",
+  "last_completed_day": 28,
+  "last_updated": "2026-11-30",
   "history": [
     {
       "day": 1,
@@ -141,6 +141,11 @@
       "day": 27,
       "date": "2026-11-29",
       "file": "lessons/week04/day027-frequency-dependent-fluctuating-selection.md"
+    },
+    {
+      "day": 28,
+      "date": "2026-11-30",
+      "file": "lessons/week04/day028-week04-review.md"
     }
   ]
 }

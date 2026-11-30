@@ -147,4 +147,4 @@ Wright（1939）建立了 S 等位基因在群体中分布的理论，以解释 
 
 ---
 
-**上一讲** [Day 026 · 自然选择 II：显性、超显性与平衡多态](day026-dominance-overdominance.md) ｜ **下一讲** Day 028 · 第 4 周复盘
+**上一讲** [Day 026 · 自然选择 II：显性、超显性与平衡多态](day026-dominance-overdominance.md) ｜ **下一讲** [Day 028 · 第 4 周复盘：群体遗传学基础](day028-week04-review.md)
