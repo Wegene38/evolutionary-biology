@@ -307,6 +307,15 @@
 | 几何平均适合度 | geometric mean fitness | 适合度逐代波动时决定长期频率变化的平均适合度 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
 | 跨物种多态 | trans-species polymorphism | 早于物种分化而存在、并在多个物种中都被维持的多态 | [Day 027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) |
 | 蛋白质电泳 | protein electrophoresis | 依据蛋白质在凝胶中迁移速率的差异检测改变电荷的氨基酸变异的方法，20 世纪 60 年代起用于估计自然群体的遗传变异 | [Day 028](lessons/week04/day028-week04-review.md) |
+| 遗传漂变 | genetic drift | 有限群体中由配子或个体的随机抽样引起的等位基因频率的随机变化 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| Wright–Fisher 模型 | Wright–Fisher model | 世代不重叠、每代从上一代基因库中有放回地随机抽取全部基因拷贝的理想化有限群体模型 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| Moran 模型 | Moran model | 世代重叠的有限群体模型，每一步随机选一个个体繁殖、一个个体死亡 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 马尔可夫链 | Markov chain | 下一状态的概率分布只取决于当前状态、而与更早历史无关的随机过程 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 转移矩阵 | transition matrix | 列出马尔可夫链从每个状态一步转到每个状态的概率的矩阵 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 吸收态 | absorbing state | 一旦进入就不再离开的状态；没有突变时等位基因的固定与丢失即为吸收态 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 固定 | fixation | 某一等位基因的频率达到 1，群体在该位点上不再有变异 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 鞅 | martingale | 下一步的条件期望等于当前值的随机过程；中性漂变下的等位基因频率即为一例 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 扩散近似 | diffusion approximation | 在大群体中把频率的离散随机变化近似为连续扩散过程的方法，时间以 2N 代为单位 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
 
 ## 三 表型进化与适应
 

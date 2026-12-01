@@ -142,4 +142,4 @@ flowchart TD
 
 ---
 
-**下周预告** 第 5 周 · 遗传漂变与有效群体大小（Day 029：遗传漂变：Wright–Fisher 与 Moran 模型）
+**下周预告** 第 5 周 · 遗传漂变与有效群体大小（[Day 029：遗传漂变：Wright–Fisher 与 Moran 模型](../week05/day029-genetic-drift-wright-fisher-moran.md)）

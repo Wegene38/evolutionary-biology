@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 28,
-  "last_updated": "2026-11-30",
+  "last_completed_day": 29,
+  "last_updated": "2026-12-01",
   "history": [
     {
       "day": 1,
@@ -146,6 +146,11 @@
       "day": 28,
       "date": "2026-11-30",
       "file": "lessons/week04/day028-week04-review.md"
+    },
+    {
+      "day": 29,
+      "date": "2026-12-01",
+      "file": "lessons/week05/day029-genetic-drift-wright-fisher-moran.md"
     }
   ]
 }
