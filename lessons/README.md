@@ -33,3 +33,4 @@
 | [027](week04/day027-frequency-dependent-fluctuating-selection.md) | 2026-11-29 | 第 4 周 | 讲授 | 自然选择 III：频率依赖、波动选择与多态维持 |
 | [028](week04/day028-week04-review.md) | 2026-11-30 | 第 4 周 | 复盘 | 第 4 周复盘：群体遗传学基础 |
 | [029](week05/day029-genetic-drift-wright-fisher-moran.md) | 2026-12-01 | 第 5 周 | 讲授 | 遗传漂变：Wright–Fisher 与 Moran 模型 |
+| [030](week05/day030-heterozygosity-fixation-probability-time.md) | 2026-12-02 | 第 5 周 | 讲授 | 杂合度丢失、固定概率与固定时间 |

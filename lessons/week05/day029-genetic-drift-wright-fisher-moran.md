@@ -198,4 +198,4 @@ $$\Pr(0 < p_t < 1) \approx 6p_0(1 - p_0)\,e^{-t/2N}.$$
 
 ---
 
-**上一讲** [Day 028 · 第 4 周复盘：群体遗传学基础](../week04/day028-week04-review.md) ｜ **下一讲** Day 030 · 杂合度丢失、固定概率与固定时间
+**上一讲** [Day 028 · 第 4 周复盘：群体遗传学基础](../week04/day028-week04-review.md) ｜ **下一讲** [Day 030 · 杂合度丢失、固定概率与固定时间](day030-heterozygosity-fixation-probability-time.md)

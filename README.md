@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **29 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **30 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -79,6 +79,7 @@
 | [027](lessons/week04/day027-frequency-dependent-fluctuating-selection.md) | 2026-11-29 | 自然选择 III：频率依赖、波动选择与多态维持 |
 | [028](lessons/week04/day028-week04-review.md) | 2026-11-30 | 第 4 周复盘：群体遗传学基础 |
 | [029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) | 2026-12-01 | 遗传漂变：Wright–Fisher 与 Moran 模型 |
+| [030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) | 2026-12-02 | 杂合度丢失、固定概率与固定时间 |
 
 ---
 

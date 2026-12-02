@@ -316,6 +316,13 @@
 | 固定 | fixation | 某一等位基因的频率达到 1，群体在该位点上不再有变异 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
 | 鞅 | martingale | 下一步的条件期望等于当前值的随机过程；中性漂变下的等位基因频率即为一例 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
 | 扩散近似 | diffusion approximation | 在大群体中把频率的离散随机变化近似为连续扩散过程的方法，时间以 2N 代为单位 | [Day 029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) |
+| 杂合度 | heterozygosity | 群体中随机抽取的两个基因拷贝在某一位点上不相同的概率；两等位基因时为 2pq | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 固定概率 | fixation probability | 某一等位基因最终在群体中固定的概率；中性时等于它当前的频率 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 分支过程 | branching process | 每个个体独立地产生随机数目后代的随机过程，用于近似稀有等位基因的早期命运 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 吸收时间 | absorption time | 从给定频率出发，直到等位基因固定或丢失所经历的代数 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 条件固定时间 | conditional fixation time | 只计入最终固定的情形时，等位基因从当前频率到固定所需的平均代数；中性新突变约为 4Ne 代 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 条件丢失时间 | conditional loss time | 只计入最终丢失的情形时，等位基因到丢失所需的平均代数；中性新突变的这一时间只随群体大小的对数增长 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 停留时间 | sojourn time | 等位基因在某一频率或拷贝数上平均停留的代数 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
 
 ## 三 表型进化与适应
 
