@@ -323,6 +323,17 @@
 | 条件固定时间 | conditional fixation time | 只计入最终固定的情形时，等位基因从当前频率到固定所需的平均代数；中性新突变约为 4Ne 代 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
 | 条件丢失时间 | conditional loss time | 只计入最终丢失的情形时，等位基因到丢失所需的平均代数；中性新突变的这一时间只随群体大小的对数增长 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
 | 停留时间 | sojourn time | 等位基因在某一频率或拷贝数上平均停留的代数 | [Day 030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) |
+| 有效群体大小 | effective population size | 与真实群体经历相同强度遗传漂变的理想 Wright–Fisher 群体的大小 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 普查群体大小 | census population size | 直接计数得到的群体个体数，实际工作中通常指成年个体数 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 近交有效大小 | inbreeding effective size | 同源相同概率增长速度与真实群体相同的理想群体的大小 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 方差有效大小 | variance effective size | 每代等位基因频率变化的方差与真实群体相同的理想群体的大小 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 溯祖有效大小 | coalescent effective size | 使真实群体的样本谱系在重新标定时间单位后与理想群体的谱系过程相同的群体大小 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 调和平均 | harmonic mean | 各数值倒数的算术平均的倒数；群体大小波动时，长期有效大小近似为各代大小的调和平均 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 子代数方差 | variance in offspring number | 亲本之间留下后代数目的方差；大于随机预期时使有效群体大小低于个体数 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 瓶颈 | bottleneck | 群体大小在一段时间内急剧下降；加速杂合度丢失，并更明显地减少稀有等位基因 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 奠基者效应 | founder effect | 少数个体建立新群体时，由于建群个体少而造成的遗传多样性丢失与等位基因频率改变 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 时间法 | temporal method | 由同一群体在不同时间取样的等位基因频率变化估计有效群体大小的方法 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| Nₑ/N 比值 | Ne/N ratio | 有效群体大小与普查群体大小之比，反映实际漂变强度相对于个体数的大小 | [Day 031](lessons/week05/day031-effective-population-size.md) |
 
 ## 三 表型进化与适应
 

@@ -194,4 +194,4 @@ $$\bar t_1 \approx 4N, \qquad \bar t_0 \approx 2\ln(2N).$$
 
 ---
 
-**上一讲** [Day 029 · 遗传漂变：Wright–Fisher 与 Moran 模型](day029-genetic-drift-wright-fisher-moran.md) ｜ **下一讲** Day 031 · 有效群体大小 Nₑ
+**上一讲** [Day 029 · 遗传漂变：Wright–Fisher 与 Moran 模型](day029-genetic-drift-wright-fisher-moran.md) ｜ **下一讲** [Day 031 · 有效群体大小 Nₑ](day031-effective-population-size.md)

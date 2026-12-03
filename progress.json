@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 30,
-  "last_updated": "2026-12-02",
+  "last_completed_day": 31,
+  "last_updated": "2026-12-03",
   "history": [
     {
       "day": 1,
@@ -156,6 +156,11 @@
       "day": 30,
       "date": "2026-12-02",
       "file": "lessons/week05/day030-heterozygosity-fixation-probability-time.md"
+    },
+    {
+      "day": 31,
+      "date": "2026-12-03",
+      "file": "lessons/week05/day031-effective-population-size.md"
     }
   ]
 }
