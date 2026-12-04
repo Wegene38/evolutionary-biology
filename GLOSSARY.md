@@ -334,6 +334,11 @@
 | 奠基者效应 | founder effect | 少数个体建立新群体时，由于建群个体少而造成的遗传多样性丢失与等位基因频率改变 | [Day 031](lessons/week05/day031-effective-population-size.md) |
 | 时间法 | temporal method | 由同一群体在不同时间取样的等位基因频率变化估计有效群体大小的方法 | [Day 031](lessons/week05/day031-effective-population-size.md) |
 | Nₑ/N 比值 | Ne/N ratio | 有效群体大小与普查群体大小之比，反映实际漂变强度相对于个体数的大小 | [Day 031](lessons/week05/day031-effective-population-size.md) |
+| 存留概率 | establishment probability | 有利新突变在稀有阶段逃脱随机丢失、进入由选择主导的增长阶段的概率；在理想的大群体中约为杂合子选择优势的 2 倍 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
+| 标度选择系数 | scaled selection coefficient | 有效群体大小与选择系数之积（常写作 2Nₑs 或 4Nₑs），衡量选择相对于漂变的强度 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
+| 轻微有害突变 | slightly deleterious mutation | 有害效应与有效群体大小的倒数同数量级、命运同时受选择与漂变影响的突变 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
+| 净化选择 | purifying selection | 降低有害突变频率并将其清除的选择 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
+| 激进氨基酸替换 | radical amino acid substitution | 使氨基酸改变为理化性质（如电荷、极性或体积）不同类别的替换；与保守替换相对 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
 
 ## 三 表型进化与适应
 

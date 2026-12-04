@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **31 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **32 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -81,6 +81,7 @@
 | [029](lessons/week05/day029-genetic-drift-wright-fisher-moran.md) | 2026-12-01 | 遗传漂变：Wright–Fisher 与 Moran 模型 |
 | [030](lessons/week05/day030-heterozygosity-fixation-probability-time.md) | 2026-12-02 | 杂合度丢失、固定概率与固定时间 |
 | [031](lessons/week05/day031-effective-population-size.md) | 2026-12-03 | 有效群体大小 Nₑ |
+| [032](lessons/week05/day032-drift-selection-interaction.md) | 2026-12-04 | 漂变与选择的相互作用 |
 
 ---
 

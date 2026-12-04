@@ -212,4 +212,4 @@ $$\hat N_e \approx \frac{t}{2\left[\hat F - 1/(2S_0) - 1/(2S_t)\right]}.$$
 
 ---
 
-**上一讲** [Day 030 · 杂合度丢失、固定概率与固定时间](day030-heterozygosity-fixation-probability-time.md) ｜ **下一讲** Day 032 · 漂变与选择的相互作用
+**上一讲** [Day 030 · 杂合度丢失、固定概率与固定时间](day030-heterozygosity-fixation-probability-time.md) ｜ **下一讲** [Day 032 · 漂变与选择的相互作用](day032-drift-selection-interaction.md)

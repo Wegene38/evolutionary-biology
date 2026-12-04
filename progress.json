@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 31,
-  "last_updated": "2026-12-03",
+  "last_completed_day": 32,
+  "last_updated": "2026-12-04",
   "history": [
     {
       "day": 1,
@@ -161,6 +161,11 @@
       "day": 31,
       "date": "2026-12-03",
       "file": "lessons/week05/day031-effective-population-size.md"
+    },
+    {
+      "day": 32,
+      "date": "2026-12-04",
+      "file": "lessons/week05/day032-drift-selection-interaction.md"
     }
   ]
 }

@@ -35,3 +35,4 @@
 | [029](week05/day029-genetic-drift-wright-fisher-moran.md) | 2026-12-01 | 第 5 周 | 讲授 | 遗传漂变：Wright–Fisher 与 Moran 模型 |
 | [030](week05/day030-heterozygosity-fixation-probability-time.md) | 2026-12-02 | 第 5 周 | 讲授 | 杂合度丢失、固定概率与固定时间 |
 | [031](week05/day031-effective-population-size.md) | 2026-12-03 | 第 5 周 | 讲授 | 有效群体大小 Nₑ |
+| [032](week05/day032-drift-selection-interaction.md) | 2026-12-04 | 第 5 周 | 讲授 | 漂变与选择的相互作用 |
