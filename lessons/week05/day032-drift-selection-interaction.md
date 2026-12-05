@@ -199,4 +199,4 @@ $$k = \mu\,\frac{S}{1 - e^{-S}}.$$
 
 ---
 
-**上一讲** [Day 031 · 有效群体大小 Nₑ](day031-effective-population-size.md) ｜ **下一讲** Day 033 · 突变–漂变平衡与中性多样性
+**上一讲** [Day 031 · 有效群体大小 Nₑ](day031-effective-population-size.md) ｜ **下一讲** [Day 033 · 突变–漂变平衡与中性多样性](day033-mutation-drift-equilibrium.md)

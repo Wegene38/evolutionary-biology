@@ -36,3 +36,4 @@
 | [030](week05/day030-heterozygosity-fixation-probability-time.md) | 2026-12-02 | 第 5 周 | 讲授 | 杂合度丢失、固定概率与固定时间 |
 | [031](week05/day031-effective-population-size.md) | 2026-12-03 | 第 5 周 | 讲授 | 有效群体大小 Nₑ |
 | [032](week05/day032-drift-selection-interaction.md) | 2026-12-04 | 第 5 周 | 讲授 | 漂变与选择的相互作用 |
+| [033](week05/day033-mutation-drift-equilibrium.md) | 2026-12-05 | 第 5 周 | 讲授 | 突变–漂变平衡与中性多样性 |

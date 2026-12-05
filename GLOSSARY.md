@@ -339,6 +339,17 @@
 | 轻微有害突变 | slightly deleterious mutation | 有害效应与有效群体大小的倒数同数量级、命运同时受选择与漂变影响的突变 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
 | 净化选择 | purifying selection | 降低有害突变频率并将其清除的选择 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
 | 激进氨基酸替换 | radical amino acid substitution | 使氨基酸改变为理化性质（如电荷、极性或体积）不同类别的替换；与保守替换相对 | [Day 032](lessons/week05/day032-drift-selection-interaction.md) |
+| 突变–漂变平衡 | mutation–drift equilibrium | 突变引入变异与漂变消除变异相互抵消时，中性多样性围绕稳定期望值波动的状态 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 无限等位基因模型 | infinite alleles model | 假定每次突变都产生群体中从未出现过的新等位基因的突变模型 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 状态相同 | identity in state | 两个基因拷贝属于同一等位基因，不论它们是否来自同一祖先拷贝 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 群体突变率 | population mutation rate | 有效群体大小与突变率之积的 4 倍，常记作 θ；决定中性多样性的平衡水平 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 有效等位基因数 | effective number of alleles | 能产生与实际群体相同纯合度的、频率相等的等位基因的数目，即纯合度的倒数 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| Ewens 抽样公式 | Ewens sampling formula | 在无限等位基因模型的中性平衡下，样本中等位基因构成的概率分布 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 充分统计量 | sufficient statistic | 包含样本中关于某一参数全部信息的统计量；在 Ewens 抽样公式下，等位基因数是 θ 的充分统计量 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| Ewens–Watterson 检验 | Ewens–Watterson test | 以样本量与等位基因数为条件，比较观察纯合度与中性预期的检验 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 无限位点模型 | infinite sites model | 假定每次新突变都发生在当时不处于多态的核苷酸位点上的突变模型 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 核苷酸多样性 | nucleotide diversity | 随机抽取的两条序列之间每个位点的平均差异数，常记作 π | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 逐步突变模型 | stepwise mutation model | 等位基因状态以整数表示、每次突变使状态增减一步的突变模型，常用于微卫星 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
 
 ## 三 表型进化与适应
 
