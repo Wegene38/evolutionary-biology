@@ -37,3 +37,4 @@
 | [031](week05/day031-effective-population-size.md) | 2026-12-03 | 第 5 周 | 讲授 | 有效群体大小 Nₑ |
 | [032](week05/day032-drift-selection-interaction.md) | 2026-12-04 | 第 5 周 | 讲授 | 漂变与选择的相互作用 |
 | [033](week05/day033-mutation-drift-equilibrium.md) | 2026-12-05 | 第 5 周 | 讲授 | 突变–漂变平衡与中性多样性 |
+| [034](week05/day034-mutation-selection-balance-genetic-load.md) | 2026-12-06 | 第 5 周 | 讲授 | 突变–选择平衡与遗传负荷 |

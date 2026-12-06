@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **33 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **34 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -83,6 +83,7 @@
 | [031](lessons/week05/day031-effective-population-size.md) | 2026-12-03 | 有效群体大小 Nₑ |
 | [032](lessons/week05/day032-drift-selection-interaction.md) | 2026-12-04 | 漂变与选择的相互作用 |
 | [033](lessons/week05/day033-mutation-drift-equilibrium.md) | 2026-12-05 | 突变–漂变平衡与中性多样性 |
+| [034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) | 2026-12-06 | 突变–选择平衡与遗传负荷 |
 
 ---
 

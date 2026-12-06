@@ -350,6 +350,17 @@
 | 无限位点模型 | infinite sites model | 假定每次新突变都发生在当时不处于多态的核苷酸位点上的突变模型 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
 | 核苷酸多样性 | nucleotide diversity | 随机抽取的两条序列之间每个位点的平均差异数，常记作 π | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
 | 逐步突变模型 | stepwise mutation model | 等位基因状态以整数表示、每次突变使状态增减一步的突变模型，常用于微卫星 | [Day 033](lessons/week05/day033-mutation-drift-equilibrium.md) |
+| 突变–选择平衡 | mutation–selection balance | 突变产生有害等位基因与选择清除它们的速度相等时的平衡；部分显性时平衡频率约为突变率除以杂合子中的选择系数，完全隐性时约为突变率与选择系数之比的平方根 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 遗传负荷 | genetic load | 群体平均适合度相对于参照基因型（通常为最适基因型）的减少比例 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 突变负荷 | mutation load | 由反复发生的有害突变造成的遗传负荷 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| Haldane–Muller 原理 | Haldane–Muller principle | 突变–选择平衡时，单个位点的突变负荷只取决于突变率（部分显性时约为突变率的 2 倍，完全隐性时约等于突变率），而与选择系数无关 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 遗传死亡 | genetic death | 个体因携带有害遗传变异而未能存活或繁殖；Muller 认为每个新的有害突变最终导致一次遗传死亡 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 基因组有害突变率 | genomic deleterious mutation rate | 每个合子每代新产生的有害突变数，常记作 U | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 协同上位 | synergistic epistasis | 多个有害突变的联合效应大于各自效应之积的上位效应 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 截断选择 | truncation selection | 超过某一阈值（如携带突变最多）的个体全部被淘汰、其余个体全部存活的选择方式 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 替代负荷 | substitutional load | 有利等位基因取代原有等位基因的过程中，群体因仍有旧基因型而承受的遗传负荷 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 选择的代价 | cost of selection | 完成一次等位基因替代所需的选择性死亡总数，以群体大小为单位；Haldane 认为通常为群体大小的 20–30 倍 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| Haldane 困境 | Haldane's dilemma | 由选择的代价推出的适应性替代速度上限（约每 300 代一次）；Kimura 以分子替代速率远超这一上限为论据支持中性理论 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
 
 ## 三 表型进化与适应
 

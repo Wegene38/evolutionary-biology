@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 33,
-  "last_updated": "2026-12-05",
+  "last_completed_day": 34,
+  "last_updated": "2026-12-06",
   "history": [
     {
       "day": 1,
@@ -171,6 +171,11 @@
       "day": 33,
       "date": "2026-12-05",
       "file": "lessons/week05/day033-mutation-drift-equilibrium.md"
+    },
+    {
+      "day": 34,
+      "date": "2026-12-06",
+      "file": "lessons/week05/day034-mutation-selection-balance-genetic-load.md"
     }
   ]
 }

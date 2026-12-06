@@ -181,4 +181,4 @@ $\theta$ 较小时，两种模型的差别不大：$\theta = 0.4$ 时，平衡�
 
 ---
 
-**上一讲** [Day 032 · 漂变与选择的相互作用](day032-drift-selection-interaction.md) ｜ **下一讲** Day 034 · 突变–选择平衡与遗传负荷
+**上一讲** [Day 032 · 漂变与选择的相互作用](day032-drift-selection-interaction.md) ｜ **下一讲** [Day 034 · 突变–选择平衡与遗传负荷](day034-mutation-selection-balance-genetic-load.md)
