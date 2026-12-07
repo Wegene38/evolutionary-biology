@@ -195,4 +195,4 @@ Haldane（1957）认为，一个群体每代用于替代的选择性死亡比例
 
 ---
 
-**上一讲** [Day 033 · 突变–漂变平衡与中性多样性](day033-mutation-drift-equilibrium.md) ｜ **下一讲** Day 035 · 第 5 周复盘
+**上一讲** [Day 033 · 突变–漂变平衡与中性多样性](day033-mutation-drift-equilibrium.md) ｜ **下一讲** [Day 035 · 第 5 周复盘：遗传漂变与有效群体大小](day035-week05-review.md)

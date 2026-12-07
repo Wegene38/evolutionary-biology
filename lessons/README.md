@@ -38,3 +38,4 @@
 | [032](week05/day032-drift-selection-interaction.md) | 2026-12-04 | 第 5 周 | 讲授 | 漂变与选择的相互作用 |
 | [033](week05/day033-mutation-drift-equilibrium.md) | 2026-12-05 | 第 5 周 | 讲授 | 突变–漂变平衡与中性多样性 |
 | [034](week05/day034-mutation-selection-balance-genetic-load.md) | 2026-12-06 | 第 5 周 | 讲授 | 突变–选择平衡与遗传负荷 |
+| [035](week05/day035-week05-review.md) | 2026-12-07 | 第 5 周 | 复盘 | 第 5 周复盘：遗传漂变与有效群体大小 |
