@@ -361,6 +361,16 @@
 | 替代负荷 | substitutional load | 有利等位基因取代原有等位基因的过程中，群体因仍有旧基因型而承受的遗传负荷 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
 | 选择的代价 | cost of selection | 完成一次等位基因替代所需的选择性死亡总数，以群体大小为单位；Haldane 认为通常为群体大小的 20–30 倍 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
 | Haldane 困境 | Haldane's dilemma | 由选择的代价推出的适应性替代速度上限（约每 300 代一次）；Kimura 以分子替代速率远超这一上限为论据支持中性理论 | [Day 034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) |
+| 亚群体 | subpopulation; deme | 物种或群体内部在空间上相对分隔、内部近似随机交配的局部群体 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 基因流 | gene flow | 迁入的个体或配子在新群体中繁殖，使等位基因在群体之间移动的过程 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 迁移率 | migration rate | 一个亚群体某一代的基因拷贝中，亲本拷贝来自其他亚群体的比例，常记作 m | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 大陆–岛屿模型 | continent–island model | 岛屿群体每代接受来自一个频率恒定的大陆群体的单向迁入的模型 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 岛屿模型 | island model | Wright 提出的群体结构模型：许多大小相同的亚群体，每代以相同比例从共同的迁移者库接受迁入 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 迁移–漂变平衡 | migration–drift equilibrium | 漂变使亚群体分化、基因流使其趋同，二者作用相抵时的平衡 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 固定指数 | fixation index (F_ST) | 亚群体间等位基因频率的方差与其最大可能值之比，度量亚群体之间的遗传分化；岛屿模型平衡时约为 1/(1 + 4Nm) | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 有效迁移者数目 | effective number of migrants (Nm) | 亚群体有效大小与迁移率之积，即每代进入一个亚群体的有效迁移者数目；决定迁移–漂变平衡时的分化程度 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 每代一个迁移者规则 | one-migrant-per-generation rule | 认为每代向亚群体迁入一个个体即足以防止亚群体内多态丢失、同时允许亚群体间频率分化的经验法则 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| 基因流的间接估计 | indirect estimate of gene flow | 由等位基因频率的分化（如 F_ST）按群体遗传模型反推迁移者数目的方法 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
 
 ## 三 表型进化与适应
 

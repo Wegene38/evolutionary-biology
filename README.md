@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **35 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **36 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -85,6 +85,7 @@
 | [033](lessons/week05/day033-mutation-drift-equilibrium.md) | 2026-12-05 | 突变–漂变平衡与中性多样性 |
 | [034](lessons/week05/day034-mutation-selection-balance-genetic-load.md) | 2026-12-06 | 突变–选择平衡与遗传负荷 |
 | [035](lessons/week05/day035-week05-review.md) | 2026-12-07 | 第 5 周复盘：遗传漂变与有效群体大小 |
+| [036](lessons/week06/day036-gene-flow-island-model.md) | 2026-12-08 | 基因流：岛屿模型与迁移–漂变平衡 |
 
 ---
 

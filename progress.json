@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 35,
-  "last_updated": "2026-12-07",
+  "last_completed_day": 36,
+  "last_updated": "2026-12-08",
   "history": [
     {
       "day": 1,
@@ -181,6 +181,11 @@
       "day": 35,
       "date": "2026-12-07",
       "file": "lessons/week05/day035-week05-review.md"
+    },
+    {
+      "day": 36,
+      "date": "2026-12-08",
+      "file": "lessons/week06/day036-gene-flow-island-model.md"
     }
   ]
 }
