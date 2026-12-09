@@ -202,4 +202,4 @@ Whitlock 与 McCauley（1999）在题为"$F_{ST} \neq 1/(4Nm + 1)$"的综述中�
 
 ---
 
-**上一讲** [Day 035 · 第 5 周复盘：遗传漂变与有效群体大小](../week05/day035-week05-review.md) ｜ **下一讲** Day 037 · F 统计量
+**上一讲** [Day 035 · 第 5 周复盘：遗传漂变与有效群体大小](../week05/day035-week05-review.md) ｜ **下一讲** [Day 037 · F 统计量](day037-f-statistics.md)

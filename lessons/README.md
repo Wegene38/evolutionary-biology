@@ -40,3 +40,4 @@
 | [034](week05/day034-mutation-selection-balance-genetic-load.md) | 2026-12-06 | 第 5 周 | 讲授 | 突变–选择平衡与遗传负荷 |
 | [035](week05/day035-week05-review.md) | 2026-12-07 | 第 5 周 | 复盘 | 第 5 周复盘：遗传漂变与有效群体大小 |
 | [036](week06/day036-gene-flow-island-model.md) | 2026-12-08 | 第 6 周 | 讲授 | 基因流：岛屿模型与迁移–漂变平衡 |
+| [037](week06/day037-f-statistics.md) | 2026-12-09 | 第 6 周 | 讲授 | F 统计量 |

@@ -371,6 +371,17 @@
 | 有效迁移者数目 | effective number of migrants (Nm) | 亚群体有效大小与迁移率之积，即每代进入一个亚群体的有效迁移者数目；决定迁移–漂变平衡时的分化程度 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
 | 每代一个迁移者规则 | one-migrant-per-generation rule | 认为每代向亚群体迁入一个个体即足以防止亚群体内多态丢失、同时允许亚群体间频率分化的经验法则 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
 | 基因流的间接估计 | indirect estimate of gene flow | 由等位基因频率的分化（如 F_ST）按群体遗传模型反推迁移者数目的方法 | [Day 036](lessons/week06/day036-gene-flow-island-model.md) |
+| F 统计量 | F-statistics | Wright 提出的一组描述层次化群体结构的参数，包括 F_IS、F_ST 与 F_IT，可解释为不同层次上基因之间的相关或杂合度的相对缺失 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 亚群体内近交系数 | within-subpopulation inbreeding coefficient (F_IS) | 个体相对于其所在亚群体的杂合子缺失，1 − H_I/H_S，反映亚群体内部的非随机交配；可以为负 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 总近交系数 | total inbreeding coefficient (F_IT) | 个体相对于整个群体的杂合子缺失，1 − H_I/H_T；满足 1 − F_IT = (1 − F_IS)(1 − F_ST) | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 基因多样度 | gene diversity | 随机抽取的两个基因拷贝不相同的概率，1 − Σp_k²；不要求 Hardy–Weinberg 平衡 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 基因分化系数 | coefficient of gene differentiation (G_ST) | Nei 定义的亚群体间基因多样度占总基因多样度的比例 (H_T − H_S)/H_T；适用于多等位基因，其上限受亚群体内多样度限制 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 标准化 G_ST | standardized G_ST (G'_ST) | G_ST 除以给定亚群体内多样度时的最大可能值，在各种多样性水平下取值范围都是 0 到 1 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| Jost 的 D | Jost's D | 以有效等位基因数为基础、对多样性作乘法分解得到的等位基因分化指标；亚群体间不共享任何等位基因时为 1 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| Weir–Cockerham 估计量 | Weir–Cockerham estimator (θ) | 基于方差分量的 F 统计量矩估计量，考虑各亚群体的样本量与亚群体数，以共同祖先群体为参照 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 平均的比值 | ratio of averages | 合并多个位点的 F_ST 时，先对各位点的分子与分母分别求和再相除的做法；比对各位点的比值求平均更稳健 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 绝对分化 | absolute divergence (d_XY) | 来自两个群体的两条序列之间平均每个位点的差异数；不像 F_ST 那样直接受群体内多样性降低的影响 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 遗传多样性的分配 | apportionment of genetic diversity | 把物种的总遗传多样性分解为群体内、群体间等层次所占比例的分析 | [Day 037](lessons/week06/day037-f-statistics.md) |
 
 ## 三 表型进化与适应
 
