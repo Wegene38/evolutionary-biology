@@ -201,4 +201,4 @@ Bhatia 等（2013）显示，对同样的人类群体，$F_{ST}$ 的估计值可
 
 ---
 
-**上一讲** [Day 036 · 基因流：岛屿模型与迁移–漂变平衡](day036-gene-flow-island-model.md) ｜ **下一讲** Day 038 · 距离隔离、PCA 与祖先成分推断
+**上一讲** [Day 036 · 基因流：岛屿模型与迁移–漂变平衡](day036-gene-flow-island-model.md) ｜ **下一讲** [Day 038 · 距离隔离、PCA 与祖先成分推断](day038-isolation-by-distance-pca-admixture.md)

@@ -382,6 +382,15 @@
 | 平均的比值 | ratio of averages | 合并多个位点的 F_ST 时，先对各位点的分子与分母分别求和再相除的做法；比对各位点的比值求平均更稳健 | [Day 037](lessons/week06/day037-f-statistics.md) |
 | 绝对分化 | absolute divergence (d_XY) | 来自两个群体的两条序列之间平均每个位点的差异数；不像 F_ST 那样直接受群体内多样性降低的影响 | [Day 037](lessons/week06/day037-f-statistics.md) |
 | 遗传多样性的分配 | apportionment of genetic diversity | 把物种的总遗传多样性分解为群体内、群体间等层次所占比例的分析 | [Day 037](lessons/week06/day037-f-statistics.md) |
+| 距离隔离 | isolation by distance | 由于个体的扩散距离有限，遗传分化随地理距离增加而增加的格局；不需要任何隔离障碍 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 邻域大小 | neighborhood size (N_b) | 连续分布群体中局部漂变强度的度量，二维时为 4πDσ²，其中 D 为有效密度，σ² 为亲子间扩散距离在一个坐标轴上的方差 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 踏脚石模型 | stepping-stone model | 亚群体排列在一维或二维格子上、迁移只发生在相邻亚群体之间的群体结构模型 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 主成分分析 | principal component analysis (PCA) | 求个体间遗传协方差矩阵的特征向量，用少数几个正交轴概括遗传变异的探索性方法；不需要预先划分群体，也不假设进化模型 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 相变（群体结构检测） | phase change (detection of population structure) | 给定样本量与位点数时，分化低于某一阈值几乎无法用主成分检测、略高于阈值则容易检测的现象；两个等大群体的阈值约为 F_ST ≈ 1/√(nm) | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 合成地图 | synthetic map | 把群体等位基因频率的主成分得分在地理空间上插值得到的地图；其中的梯度与波纹可能只是空间数据主成分分析的数学结果 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 模型基聚类 | model-based clustering | 用明确的概率模型把个体归入若干类群或估计其祖先成分的方法，如 STRUCTURE 与 ADMIXTURE；结果依赖于模型的假设 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 祖先成分 | ancestry proportions (q) | 混合模型中个体的基因拷贝来自 K 个模型群体的比例；是模型拟合的结果，不一定对应真实的历史群体或混合事件 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 幽灵群体 | ghost population | 对样本的历史有贡献、但未被取样或已经灭绝的群体；混合模型常把它表示为与之最接近的已取样群体的混合 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
 
 ## 三 表型进化与适应
 
