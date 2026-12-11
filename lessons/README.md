@@ -42,3 +42,4 @@
 | [036](week06/day036-gene-flow-island-model.md) | 2026-12-08 | 第 6 周 | 讲授 | 基因流：岛屿模型与迁移–漂变平衡 |
 | [037](week06/day037-f-statistics.md) | 2026-12-09 | 第 6 周 | 讲授 | F 统计量 |
 | [038](week06/day038-isolation-by-distance-pca-admixture.md) | 2026-12-10 | 第 6 周 | 讲授 | 距离隔离、PCA 与祖先成分推断 |
+| [039](week06/day039-inbreeding-kinship-ibd-roh.md) | 2026-12-11 | 第 6 周 | 讲授 | 近交与亲缘：IBD、亲缘系数与 ROH |

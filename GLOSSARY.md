@@ -391,6 +391,16 @@
 | 模型基聚类 | model-based clustering | 用明确的概率模型把个体归入若干类群或估计其祖先成分的方法，如 STRUCTURE 与 ADMIXTURE；结果依赖于模型的假设 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
 | 祖先成分 | ancestry proportions (q) | 混合模型中个体的基因拷贝来自 K 个模型群体的比例；是模型拟合的结果，不一定对应真实的历史群体或混合事件 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
 | 幽灵群体 | ghost population | 对样本的历史有贡献、但未被取样或已经灭绝的群体；混合模型常把它表示为与之最接近的已取样群体的混合 | [Day 038](lessons/week06/day038-isolation-by-distance-pca-admixture.md) |
+| 同源相同 | identity by descent (IBD) | 两个基因拷贝是参照时间之后同一个祖先拷贝的复制；只有相对于参照群体或参照时间才有意义 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 参照群体 | reference population | 定义同源相同、近交与亲缘时作为基准的群体；其中随机抽取的个体被视为无亲缘、非近交 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 亲缘系数 | kinship coefficient (coancestry) | 从两个个体中各随机抽取一个等位基因、二者同源相同的概率；等于二者所生后代的近交系数 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 亲缘关系系数 | coefficient of relationship (r) | 亲缘系数的两倍；对非近交个体即两者共享的基因组比例的期望 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 路径法 | path counting | 由系谱计算近交系数的方法：对经过每个共同祖先的每条路径求 (1/2)^n (1 + F_A) 之和 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| IBD 共享概率 | IBD sharing probabilities (k0, k1, k2) | 两个非近交个体在一个位点上共享 0、1、2 个同源相同等位基因的概率；亲缘系数等于 k1/4 + k2/2 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 实际亲缘 | realized relatedness | 两个个体实际共享的同源相同基因组比例；因孟德尔分离与重组而围绕系谱期望值变化 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 基因组亲缘矩阵 | genomic relationship matrix (GRM) | 由标准化基因型计算的个体间遗传协方差矩阵，非对角元素估计两倍亲缘系数，对角元素减 1 估计近交系数；数值依赖于参照等位基因频率 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 纯合片段 | runs of homozygosity (ROH) | 个体基因组中连续纯合的长片段，通常是从共同祖先继承的同源相同片段；长度反映共同祖先的年代 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 基于纯合片段的近交系数 | genomic inbreeding coefficient from ROH (F_ROH) | 长于某一阈值的纯合片段总长度占常染色体基因组长度的比例，是实际近交的直接度量 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
 
 ## 三 表型进化与适应
 

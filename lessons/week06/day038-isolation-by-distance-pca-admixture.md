@@ -198,4 +198,4 @@ Lawson、van Dorp 与 Falush（2018）用模拟说明了这一点（表 1）。�
 
 ---
 
-**上一讲** [Day 037 · F 统计量](day037-f-statistics.md) ｜ **下一讲** Day 039 · 近交与亲缘：IBD、亲缘系数与 ROH
+**上一讲** [Day 037 · F 统计量](day037-f-statistics.md) ｜ **下一讲** [Day 039 · 近交与亲缘：IBD、亲缘系数与 ROH](day039-inbreeding-kinship-ibd-roh.md)
