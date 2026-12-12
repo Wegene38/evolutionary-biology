@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 39,
-  "last_updated": "2026-12-11",
+  "last_completed_day": 40,
+  "last_updated": "2026-12-12",
   "history": [
     {
       "day": 1,
@@ -201,6 +201,11 @@
       "day": 39,
       "date": "2026-12-11",
       "file": "lessons/week06/day039-inbreeding-kinship-ibd-roh.md"
+    },
+    {
+      "day": 40,
+      "date": "2026-12-12",
+      "file": "lessons/week06/day040-inbreeding-depression-heterosis.md"
     }
   ]
 }

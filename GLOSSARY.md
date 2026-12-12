@@ -401,6 +401,18 @@
 | 基因组亲缘矩阵 | genomic relationship matrix (GRM) | 由标准化基因型计算的个体间遗传协方差矩阵，非对角元素估计两倍亲缘系数，对角元素减 1 估计近交系数；数值依赖于参照等位基因频率 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
 | 纯合片段 | runs of homozygosity (ROH) | 个体基因组中连续纯合的长片段，通常是从共同祖先继承的同源相同片段；长度反映共同祖先的年代 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
 | 基于纯合片段的近交系数 | genomic inbreeding coefficient from ROH (F_ROH) | 长于某一阈值的纯合片段总长度占常染色体基因组长度的比例，是实际近交的直接度量 | [Day 039](lessons/week06/day039-inbreeding-kinship-ibd-roh.md) |
+| 近交衰退 | inbreeding depression | 近交后代某一性状（尤其是适合度组分）的均值低于非近交后代的现象；需要显性，且各位点的显性主要朝同一方向 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 方向性显性 | directional dominance | 多个位点的显性偏差主要朝同一方向，即提高性状值的等位基因倾向于显性；是近交衰退与杂种优势的前提 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 近交负荷 | inbreeding load (B) | 适合度或存活率的对数随近交系数下降的斜率，以每个配子携带的致死当量数表示 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 致死当量 | lethal equivalent | 一组有害等位基因，若全部处于纯合状态平均造成一次死亡，例如一个致死等位基因，或两个各使死亡概率为 1/2 的等位基因 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 部分显性假说 | partial dominance hypothesis | 认为近交衰退主要来自许多由突变–选择平衡维持的隐性或部分隐性有害等位基因在纯合子中的表达 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 超显性假说 | overdominance hypothesis | 认为近交衰退主要来自许多位点上杂合子优势的丧失 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 假超显性 | pseudo-overdominance | 两个紧密连锁、处于互斥相的隐性有害等位基因使一段染色体表现得像一个超显性位点的现象 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 清除 | purging | 近交使隐性有害等位基因更多地以纯合形式暴露于选择而被淘汰，从而降低近交衰退；对强有害突变有效，对轻度有害、部分隐性的突变效率很低 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 漂变负荷 | drift load | 小群体中漂变使轻度有害等位基因频率升高乃至固定而造成的平均适合度下降；已固定的负荷不表现为群体内的近交衰退 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 杂种优势 | heterosis (hybrid vigor) | 两个自交系或遗传分化群体杂交所得 F1 的均值超过双亲平均值（或较优亲本）的现象 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 遗传拯救 | genetic rescue | 向小而近交的群体引入其他群体的个体或基因，以降低近交衰退、提高适合度与种群增长 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 远交衰退 | outbreeding depression | 遗传分化群体之间杂交的后代适合度下降的现象，可能源于局部适应的丧失或共适应的基因组合被重组打破 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
 
 ## 三 表型进化与适应
 

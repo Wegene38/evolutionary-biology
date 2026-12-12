@@ -173,4 +173,4 @@ Kardos、Luikart 与 Allendorf（2015）用模拟比较了两类度量：使用 
 
 ---
 
-**上一讲** [Day 038 · 距离隔离、PCA 与祖先成分推断](day038-isolation-by-distance-pca-admixture.md) ｜ **下一讲** Day 040 · 近交衰退与杂种优势
+**上一讲** [Day 038 · 距离隔离、PCA 与祖先成分推断](day038-isolation-by-distance-pca-admixture.md) ｜ **下一讲** [Day 040 · 近交衰退与杂种优势](day040-inbreeding-depression-heterosis.md)
