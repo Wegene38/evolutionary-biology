@@ -44,3 +44,4 @@
 | [038](week06/day038-isolation-by-distance-pca-admixture.md) | 2026-12-10 | 第 6 周 | 讲授 | 距离隔离、PCA 与祖先成分推断 |
 | [039](week06/day039-inbreeding-kinship-ibd-roh.md) | 2026-12-11 | 第 6 周 | 讲授 | 近交与亲缘：IBD、亲缘系数与 ROH |
 | [040](week06/day040-inbreeding-depression-heterosis.md) | 2026-12-12 | 第 6 周 | 讲授 | 近交衰退与杂种优势 |
+| [041](week06/day041-migration-selection-local-adaptation.md) | 2026-12-13 | 第 6 周 | 讲授 | 迁移–选择平衡与局部适应 |

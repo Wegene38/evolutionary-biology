@@ -413,6 +413,18 @@
 | 杂种优势 | heterosis (hybrid vigor) | 两个自交系或遗传分化群体杂交所得 F1 的均值超过双亲平均值（或较优亲本）的现象 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
 | 遗传拯救 | genetic rescue | 向小而近交的群体引入其他群体的个体或基因，以降低近交衰退、提高适合度与种群增长 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
 | 远交衰退 | outbreeding depression | 遗传分化群体之间杂交的后代适合度下降的现象，可能源于局部适应的丧失或共适应的基因组合被重组打破 | [Day 040](lessons/week06/day040-inbreeding-depression-heterosis.md) |
+| 分歧选择 | divergent selection | 不同地点或生境中的选择有利于不同的等位基因或表型；与基因流对抗时决定能否形成局部适应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 迁移–选择平衡 | migration–selection balance | 迁移带入的不利等位基因与选择对它的清除相抵时的平衡；单倍体大陆–岛屿模型中迁入等位基因的平衡频率为迁移率与选择系数之比 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 基因流淹没 | swamping (by gene flow) | 迁移相对于选择过强，局部有利的等位基因无法维持而被迁入的等位基因取代；单倍体大陆–岛屿模型中的条件是迁移率不小于选择系数 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 迁移负荷 | migration load | 迁入的不适应等位基因造成的平均适合度下降；单倍体模型中平衡时等于迁移率而与选择强度无关 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 渐变群 | cline | 等位基因频率或表型均值沿地理距离或环境梯度逐渐变化的格局 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 渐变群宽度 | cline width | 常定义为渐变群最大斜率的倒数；在环境阶跃模型中与扩散距离的标准差成正比，与选择系数的平方根成反比 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 特征长度 | characteristic length | 由扩散与选择决定的空间尺度，约为每代扩散距离的标准差除以选择系数的平方根；环境在更短距离内的变化，群体无法随之响应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 局部适应 | local adaptation | 各地群体在本地生境中的适合度高于来自其他生境的群体，是分歧选择克服基因流与漂变的结果 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 相互移植实验 | reciprocal transplant experiment | 把不同来源的群体互相移植到彼此的生境中（包括本地），在同一地点比较其适合度，以检验局部适应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 本地–外来判据 | local vs. foreign criterion | 在同一地点比较本地群体与外来群体的适合度；本地群体较高时支持局部适应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 家园–异地判据 | home vs. away criterion | 比较同一群体在本地与在其他地点的适合度；结果受地点本身优劣的影响，不能单独证明局部适应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 适合度权衡 | fitness trade-off | 在一个环境中提高适合度的性状或等位基因在另一个环境中降低适合度；相互移植实验中表现为各群体都在本地表现最好 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
 
 ## 三 表型进化与适应
 

@@ -170,4 +170,4 @@ Shull 在 1908 年报告了玉米自交系的研究：自交使生长势下降�
 
 ---
 
-**上一讲** [Day 039 · 近交与亲缘：IBD、亲缘系数与 ROH](day039-inbreeding-kinship-ibd-roh.md) ｜ **下一讲** Day 041 · 迁移–选择平衡与局部适应
+**上一讲** [Day 039 · 近交与亲缘：IBD、亲缘系数与 ROH](day039-inbreeding-kinship-ibd-roh.md) ｜ **下一讲** [Day 041 · 迁移–选择平衡与局部适应](day041-migration-selection-local-adaptation.md)
