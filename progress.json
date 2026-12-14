@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 41,
-  "last_updated": "2026-12-13",
+  "last_completed_day": 42,
+  "last_updated": "2026-12-14",
   "history": [
     {
       "day": 1,
@@ -211,6 +211,11 @@
       "day": 41,
       "date": "2026-12-13",
       "file": "lessons/week06/day041-migration-selection-local-adaptation.md"
+    },
+    {
+      "day": 42,
+      "date": "2026-12-14",
+      "file": "lessons/week06/day042-week06-review.md"
     }
   ]
 }

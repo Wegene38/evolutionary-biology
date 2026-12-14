@@ -171,4 +171,4 @@ Leimu 与 Fischer（2008）汇总了 35 项研究，涉及 32 种植物的 1032 
 
 ---
 
-**上一讲** [Day 040 · 近交衰退与杂种优势](day040-inbreeding-depression-heterosis.md) ｜ **下一讲** Day 042 · 第 6 周复盘
+**上一讲** [Day 040 · 近交衰退与杂种优势](day040-inbreeding-depression-heterosis.md) ｜ **下一讲** [Day 042 · 第 6 周复盘：迁移、群体结构与近交](day042-week06-review.md)
