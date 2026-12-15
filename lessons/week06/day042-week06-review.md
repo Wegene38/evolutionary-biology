@@ -214,4 +214,4 @@ flowchart TD
 
 ---
 
-**下周预告** 第 7 周 · 溯祖理论（Day 043：溯祖 I：Kingman 溯祖）
+**下周预告** 第 7 周 · 溯祖理论（[Day 043：溯祖 I：Kingman 溯祖](../week07/day043-kingman-coalescent.md)）

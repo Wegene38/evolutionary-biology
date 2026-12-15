@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 42,
-  "last_updated": "2026-12-14",
+  "last_completed_day": 43,
+  "last_updated": "2026-12-15",
   "history": [
     {
       "day": 1,
@@ -216,6 +216,11 @@
       "day": 42,
       "date": "2026-12-14",
       "file": "lessons/week06/day042-week06-review.md"
+    },
+    {
+      "day": 43,
+      "date": "2026-12-15",
+      "file": "lessons/week07/day043-kingman-coalescent.md"
     }
   ]
 }

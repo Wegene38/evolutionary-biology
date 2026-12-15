@@ -425,6 +425,18 @@
 | 本地–外来判据 | local vs. foreign criterion | 在同一地点比较本地群体与外来群体的适合度；本地群体较高时支持局部适应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
 | 家园–异地判据 | home vs. away criterion | 比较同一群体在本地与在其他地点的适合度；结果受地点本身优劣的影响，不能单独证明局部适应 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
 | 适合度权衡 | fitness trade-off | 在一个环境中提高适合度的性状或等位基因在另一个环境中降低适合度；相互移植实验中表现为各群体都在本地表现最好 | [Day 041](lessons/week06/day041-migration-selection-local-adaptation.md) |
+| 溯祖理论 | coalescent theory | 从样本出发、向过去追溯基因拷贝谱系的群体遗传学理论框架；中性条件下可以先生成谱系、再在谱系上放置突变 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| Kingman 溯祖 | Kingman coalescent | k 条谱系以速率 k(k−1)/2 两两随机合并、直至最近共同祖先的连续时间马尔可夫过程；是一大类中性群体模型在大群体极限下的共同谱系 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 基因谱系 | gene genealogy | 样本中各基因拷贝沿亲本—后代关系向过去追溯形成的树；在不发生重组的位点上为一棵二叉树 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 谱系 | lineage | 在溯祖理论中指一个样本拷贝向过去追溯时依次经过的祖先拷贝；两条谱系落到同一亲本拷贝上即合并为一条 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 溯祖事件 | coalescence event | 两条或多条谱系在过去某一代追溯到同一个亲本拷贝而合并的事件 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 成对溯祖时间 | pairwise coalescence time | 两个基因拷贝的谱系合并所需的时间；理想二倍体群体中以 2N 代为单位近似服从均值为 1 的指数分布 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 溯祖时间尺度 | coalescent time scale | 以每代合并概率的倒数为单位计时（理想二倍体群体为 2N 代），使不同群体模型的谱系服从同一个过程 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 合并概率 | coalescence probability | 随机抽取的两个不同拷贝在上一代来自同一亲本的概率；可交换模型中等于后代数方差除以拷贝数减 1 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 可交换群体模型 | exchangeable population model (Cannings model) | 各拷贝后代数的联合分布在重新编号后保持不变的中性繁殖模型；Wright–Fisher 模型与 Moran 模型都是其特例 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 排序标记历史 | ranked labelled history | 带标签的树拓扑连同各内部节点合并的先后次序；Kingman 溯祖下 n 个样本的每种排序标记历史概率相同 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 多重合并溯祖 | multiple-merger coalescent | 允许三条及以上谱系同时合并的溯祖过程；在后代数分布极度偏斜的群体中取代 Kingman 溯祖 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 线粒体夏娃 | mitochondrial Eve | 现代人线粒体 DNA 的最近共同祖先；她的存在是溯祖过程的必然结果，并不意味着当时只有一位女性或群体经历过瓶颈 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
 
 ## 三 表型进化与适应
 

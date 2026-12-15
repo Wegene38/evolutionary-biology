@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **42 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **43 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -92,6 +92,7 @@
 | [040](lessons/week06/day040-inbreeding-depression-heterosis.md) | 2026-12-12 | 近交衰退与杂种优势 |
 | [041](lessons/week06/day041-migration-selection-local-adaptation.md) | 2026-12-13 | 迁移–选择平衡与局部适应 |
 | [042](lessons/week06/day042-week06-review.md) | 2026-12-14 | 第 6 周复盘：迁移、群体结构与近交 |
+| [043](lessons/week07/day043-kingman-coalescent.md) | 2026-12-15 | 溯祖 I：Kingman 溯祖 |
 
 ---
 
