@@ -437,6 +437,16 @@
 | 排序标记历史 | ranked labelled history | 带标签的树拓扑连同各内部节点合并的先后次序；Kingman 溯祖下 n 个样本的每种排序标记历史概率相同 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
 | 多重合并溯祖 | multiple-merger coalescent | 允许三条及以上谱系同时合并的溯祖过程；在后代数分布极度偏斜的群体中取代 Kingman 溯祖 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
 | 线粒体夏娃 | mitochondrial Eve | 现代人线粒体 DNA 的最近共同祖先；她的存在是溯祖过程的必然结果，并不意味着当时只有一位女性或群体经历过瓶颈 | [Day 043](lessons/week07/day043-kingman-coalescent.md) |
+| 最近共同祖先时间 | time to the most recent common ancestor (TMRCA) | 样本全部谱系合并为一条所需的时间；Kingman 溯祖下期望为 2(1−1/n) 个溯祖时间单位，主要由最后一次合并决定 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 总枝长 | total branch length | 基因树所有枝长之和，决定树上积累的中性突变数；Kingman 溯祖下期望为调和数的 2 倍，只随样本大小对数增长 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 调和数 | harmonic number | 此处指 1 + 1/2 + … + 1/(n−1)，约为 ln(n−1) + 0.577；分离位点数期望与 Watterson 估计量中的系数 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 分离位点 | segregating site | 样本中存在两种或以上状态的核苷酸位点；无限位点模型下每个分离位点对应基因树上的一次突变 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| Watterson 估计量 | Watterson's estimator | 以分离位点数除以调和数估计 θ；标准中性模型下无偏，样本较大时方差小于 Tajima 估计量，但对测序错误敏感 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| Tajima 估计量 | Tajima's estimator | 以样本中序列两两差异数的平均值估计 θ；标准中性模型下无偏，对中频变异赋予较大权重，方差随样本增大趋于一个不为零的下限 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 无偏估计量 | unbiased estimator | 期望等于被估参数的估计量；无偏并不意味着精确，单个位点上的 θ 估计量方差可以很大 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 谱系方差 | genealogical variance | 估计量方差中由基因树形状与枝长的随机性引起的部分；不能靠加长不重组的序列消除，增加样本收效甚微，主要靠增加相互独立的位点降低 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 单例变异 | singleton | 在样本中只出现在一条序列上的变异；测序错误多表现为单例变异 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 确认偏倚 | ascertainment bias | 变异位点在特定发现样本中筛选得到，所得位点集合的频率分布因而系统地偏离总体；SNP 芯片数据低估稀有变异 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
 
 ## 三 表型进化与适应
 

@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 43,
-  "last_updated": "2026-12-15",
+  "last_completed_day": 44,
+  "last_updated": "2026-12-16",
   "history": [
     {
       "day": 1,
@@ -221,6 +221,11 @@
       "day": 43,
       "date": "2026-12-15",
       "file": "lessons/week07/day043-kingman-coalescent.md"
+    },
+    {
+      "day": 44,
+      "date": "2026-12-16",
+      "file": "lessons/week07/day044-gene-trees-tmrca-theta-estimators.md"
     }
   ]
 }

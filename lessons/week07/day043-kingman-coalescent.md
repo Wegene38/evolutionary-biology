@@ -207,4 +207,4 @@ $$\Pr(S = j) = \int_0^\infty e^{-\tau}\,e^{-\theta\tau}\frac{(\theta\tau)^{j}}{j
 
 ---
 
-**上一讲** [Day 042 · 第 6 周复盘：迁移、群体结构与近交](../week06/day042-week06-review.md) ｜ **下一讲** Day 044 · 溯祖 II：基因树、TMRCA 与 θ 的估计量
+**上一讲** [Day 042 · 第 6 周复盘：迁移、群体结构与近交](../week06/day042-week06-review.md) ｜ **下一讲** [Day 044 · 溯祖 II：基因树、TMRCA 与 θ 的估计量](day044-gene-trees-tmrca-theta-estimators.md)

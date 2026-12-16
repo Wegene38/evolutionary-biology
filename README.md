@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **43 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **44 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -93,6 +93,7 @@
 | [041](lessons/week06/day041-migration-selection-local-adaptation.md) | 2026-12-13 | 迁移–选择平衡与局部适应 |
 | [042](lessons/week06/day042-week06-review.md) | 2026-12-14 | 第 6 周复盘：迁移、群体结构与近交 |
 | [043](lessons/week07/day043-kingman-coalescent.md) | 2026-12-15 | 溯祖 I：Kingman 溯祖 |
+| [044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) | 2026-12-16 | 溯祖 II：基因树、TMRCA 与 θ 的估计量 |
 
 ---
 
