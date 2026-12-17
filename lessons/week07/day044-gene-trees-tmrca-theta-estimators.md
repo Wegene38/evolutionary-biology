@@ -216,4 +216,4 @@ Nielsen（2016）回顾了这篇论文在现代群体遗传学中的地位。$n 
 
 ---
 
-**上一讲** [Day 043 · 溯祖 I：Kingman 溯祖](day043-kingman-coalescent.md) ｜ **下一讲** Day 045 · 溯祖 III：人口历史与位点频谱（SFS）
+**上一讲** [Day 043 · 溯祖 I：Kingman 溯祖](day043-kingman-coalescent.md) ｜ **下一讲** [Day 045 · 溯祖 III：人口历史与位点频谱（SFS）](day045-demography-site-frequency-spectrum.md)

@@ -48,3 +48,4 @@
 | [042](week06/day042-week06-review.md) | 2026-12-14 | 第 6 周 | 复盘 | 第 6 周复盘：迁移、群体结构与近交 |
 | [043](week07/day043-kingman-coalescent.md) | 2026-12-15 | 第 7 周 | 讲授 | 溯祖 I：Kingman 溯祖 |
 | [044](week07/day044-gene-trees-tmrca-theta-estimators.md) | 2026-12-16 | 第 7 周 | 讲授 | 溯祖 II：基因树、TMRCA 与 θ 的估计量 |
+| [045](week07/day045-demography-site-frequency-spectrum.md) | 2026-12-17 | 第 7 周 | 讲授 | 溯祖 III：人口历史与位点频谱（SFS） |

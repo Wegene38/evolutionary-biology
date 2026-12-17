@@ -447,6 +447,18 @@
 | 谱系方差 | genealogical variance | 估计量方差中由基因树形状与枝长的随机性引起的部分；不能靠加长不重组的序列消除，增加样本收效甚微，主要靠增加相互独立的位点降低 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
 | 单例变异 | singleton | 在样本中只出现在一条序列上的变异；测序错误多表现为单例变异 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
 | 确认偏倚 | ascertainment bias | 变异位点在特定发现样本中筛选得到，所得位点集合的频率分布因而系统地偏离总体；SNP 芯片数据低估稀有变异 | [Day 044](lessons/week07/day044-gene-trees-tmrca-theta-estimators.md) |
+| 位点频谱 | site frequency spectrum (SFS) | 样本中衍生等位基因恰好出现 1、2、…、n−1 次的分离位点数构成的向量；中性恒定群体中第 i 项的期望为 θ/i | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 衍生等位基因 | derived allele | 由突变产生、区别于祖先状态的等位基因；祖先状态通常借助外类群判定 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 折叠频谱 | folded SFS | 祖先状态未知时按次要等位基因频率统计的频谱，把频率为 i 与 n−i 的类别合并 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 定向错误 | polarization error | 祖先状态被判反，使频率为 i 的位点被计入 n−i；对高频衍生等位基因的计数影响最大 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 时间变换 | time change | 以累积合并强度重新计时，把群体大小变化时的溯祖化为标准 Kingman 溯祖的方法 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 星状谱系 | star-like genealogy | 末端枝长、内部枝短的基因树，常见于快速扩张的群体，使单例变异过多 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 联合位点频谱 | joint site frequency spectrum (joint SFS) | 多个群体中各位点衍生等位基因计数的联合分布，用于推断群体分化与迁移的历史 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 复合似然 | composite likelihood | 把并不独立的数据单元（如连锁位点）当作独立而相乘得到的似然；可用于点估计，但不确定性需另行估计 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 可辨识性 | identifiability | 不同的参数值产生不同的数据分布；任意形状的群体大小历史不能由频谱唯一确定 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 序贯马尔可夫溯祖 | sequentially Markovian coalescent (SMC) | 排除祖先物质没有重叠的谱系之间的合并，使沿染色体依次生成的局部谱系构成马尔可夫过程的近似 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 成对序贯马尔可夫溯祖 | pairwise sequentially Markovian coalescent (PSMC) | 由单个二倍体基因组沿染色体变化的成对溯祖时间，用隐马尔可夫模型推断有效群体大小历史的方法 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 逆瞬时溯祖速率 | inverse instantaneous coalescence rate (IICR) | 两条谱系在某一时刻合并速率的倒数；只有在随机交配群体中才等于群体大小 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
 
 ## 三 表型进化与适应
 

@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 44,
-  "last_updated": "2026-12-16",
+  "last_completed_day": 45,
+  "last_updated": "2026-12-17",
   "history": [
     {
       "day": 1,
@@ -226,6 +226,11 @@
       "day": 44,
       "date": "2026-12-16",
       "file": "lessons/week07/day044-gene-trees-tmrca-theta-estimators.md"
+    },
+    {
+      "day": 45,
+      "date": "2026-12-17",
+      "file": "lessons/week07/day045-demography-site-frequency-spectrum.md"
     }
   ]
 }
