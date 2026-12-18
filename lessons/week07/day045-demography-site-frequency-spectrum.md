@@ -204,4 +204,4 @@ PSMC 实际估计的是成对溯祖速率的倒数，Mazet 等（2016）称之�
 
 ---
 
-**上一讲** [Day 044 · 溯祖 II：基因树、TMRCA 与 θ 的估计量](day044-gene-trees-tmrca-theta-estimators.md) ｜ **下一讲** Day 046 · 溯祖 IV：结构化溯祖与不完全谱系分选
+**上一讲** [Day 044 · 溯祖 II：基因树、TMRCA 与 θ 的估计量](day044-gene-trees-tmrca-theta-estimators.md) ｜ **下一讲** [Day 046 · 溯祖 IV：结构化溯祖与不完全谱系分选](day046-structured-coalescent-incomplete-lineage-sorting.md)

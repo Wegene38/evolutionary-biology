@@ -49,3 +49,4 @@
 | [043](week07/day043-kingman-coalescent.md) | 2026-12-15 | 第 7 周 | 讲授 | 溯祖 I：Kingman 溯祖 |
 | [044](week07/day044-gene-trees-tmrca-theta-estimators.md) | 2026-12-16 | 第 7 周 | 讲授 | 溯祖 II：基因树、TMRCA 与 θ 的估计量 |
 | [045](week07/day045-demography-site-frequency-spectrum.md) | 2026-12-17 | 第 7 周 | 讲授 | 溯祖 III：人口历史与位点频谱（SFS） |
+| [046](week07/day046-structured-coalescent-incomplete-lineage-sorting.md) | 2026-12-18 | 第 7 周 | 讲授 | 溯祖 IV：结构化溯祖与不完全谱系分选 |

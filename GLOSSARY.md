@@ -459,6 +459,20 @@
 | 序贯马尔可夫溯祖 | sequentially Markovian coalescent (SMC) | 排除祖先物质没有重叠的谱系之间的合并，使沿染色体依次生成的局部谱系构成马尔可夫过程的近似 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
 | 成对序贯马尔可夫溯祖 | pairwise sequentially Markovian coalescent (PSMC) | 由单个二倍体基因组沿染色体变化的成对溯祖时间，用隐马尔可夫模型推断有效群体大小历史的方法 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
 | 逆瞬时溯祖速率 | inverse instantaneous coalescence rate (IICR) | 两条谱系在某一时刻合并速率的倒数；只有在随机交配群体中才等于群体大小 | [Day 045](lessons/week07/day045-demography-site-frequency-spectrum.md) |
+| 结构化溯祖 | structured coalescent | 样本谱系在亚群体之间迁移、只在同一亚群体内合并的溯祖过程，是 Kingman 溯祖在有群体结构时的推广 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 反向迁移率 | backward migration rate | 某亚群体当前的基因拷贝中上一代来自另一亚群体的比例；决定结构化溯祖中谱系的移动 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 散布期 | scattering phase | 亚群体很多时，取自同一亚群体的谱系在本地合并或迁出、直到剩余谱系分处不同亚群体的短暂阶段 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 收集期 | collecting phase | 散布期之后，分处不同亚群体的谱系逐渐相遇并合并的漫长阶段，近似为有效大小较大的 Kingman 溯祖 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 隔离模型 | isolation model | 祖先群体在某一时刻分裂为此后不再交换基因的群体的模型 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 隔离–迁移模型 | isolation with migration (IM) model | 群体分裂后仍持续交换迁移者的模型，参数包括现存与祖先群体的大小、分裂时间与迁移率 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 祖先多态性 | ancestral polymorphism | 群体或物种分化之前已存在于祖先群体中的多态性；使基因的分化时间早于群体的分化时间 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 净核苷酸差异 | net nucleotide divergence | 群体间平均核苷酸差异减去两群体内多样性的均值，用于估计分化以来积累的差异 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 物种树 | species tree | 物种分化的顺序与时间；各位点的基因树在其内部演化 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 不完全谱系分选 | incomplete lineage sorting (ILS) | 祖先群体中的谱系在相继的物种形成之间未能合并，使基因树与物种树拓扑不同的现象 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 多物种溯祖 | multispecies coalescent (MSC) | 以物种树为参数、在其各分支上分别进行溯祖，描述基因树在物种树内的分布的模型 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 异常基因树 | anomalous gene tree | 出现概率高于与物种树一致的拓扑的基因树；在不对称的四物种树及所有五个以上物种的物种树中，部分枝长组合下出现 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 相互单系 | reciprocal monophyly | 两个物种的样本谱系各自构成单系群 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 溯祖隐马尔可夫模型 | coalescent hidden Markov model (CoalHMM) | 把沿基因组比对变化的局部谱系作为隐状态，估计物种形成时间与祖先有效大小的方法 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
 
 ## 三 表型进化与适应
 

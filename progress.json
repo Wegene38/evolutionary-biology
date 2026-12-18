@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 45,
-  "last_updated": "2026-12-17",
+  "last_completed_day": 46,
+  "last_updated": "2026-12-18",
   "history": [
     {
       "day": 1,
@@ -231,6 +231,11 @@
       "day": 45,
       "date": "2026-12-17",
       "file": "lessons/week07/day045-demography-site-frequency-spectrum.md"
+    },
+    {
+      "day": 46,
+      "date": "2026-12-18",
+      "file": "lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md"
     }
   ]
 }
