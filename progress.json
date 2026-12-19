@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 46,
-  "last_updated": "2026-12-18",
+  "last_completed_day": 47,
+  "last_updated": "2026-12-19",
   "history": [
     {
       "day": 1,
@@ -236,6 +236,11 @@
       "day": 46,
       "date": "2026-12-18",
       "file": "lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md"
+    },
+    {
+      "day": 47,
+      "date": "2026-12-19",
+      "file": "lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md"
     }
   ]
 }

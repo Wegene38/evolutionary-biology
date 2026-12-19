@@ -473,6 +473,20 @@
 | 异常基因树 | anomalous gene tree | 出现概率高于与物种树一致的拓扑的基因树；在不对称的四物种树及所有五个以上物种的物种树中，部分枝长组合下出现 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
 | 相互单系 | reciprocal monophyly | 两个物种的样本谱系各自构成单系群 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
 | 溯祖隐马尔可夫模型 | coalescent hidden Markov model (CoalHMM) | 把沿基因组比对变化的局部谱系作为隐状态，估计物种形成时间与祖先有效大小的方法 | [Day 046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) |
+| 带重组的溯祖 | coalescent with recombination | 向过去追溯时，谱系既可两两合并，也可因重组分为分别携带断点两侧祖先物质的两条谱系的溯祖过程 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 群体重组率 | population-scaled recombination rate (ρ) | 4Nr，r 为区段每代的重组概率；以 2N 代为时间单位时，每条谱系的重组速率为 ρ/2 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 祖先物质 | ancestral material | 谱系所携带的、在样本中留有后代的那部分序列；带重组的溯祖只需追踪祖先物质 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 局部树 | local tree (marginal tree) | 基因组某一位置上样本的谱系；带重组的溯祖下每棵局部树都服从 Kingman 溯祖，相邻局部树高度相关 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 祖先重组图 | ancestral recombination graph (ARG) | 记录样本祖先中全部合并与重组事件的图，所有位置的局部树都嵌在其中 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 剪枝–再嫁接 | subtree prune and regraft (SPR) | 剪下一棵子树并接到树上另一处的操作；每个断点只对应一次重组时，相邻局部树相差一次 SPR | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| SMC′ | SMC′ (SMC prime) | 序贯马尔可夫溯祖的改进，允许重组后漂浮的谱系接回自身原来的枝，更接近精确模型且仍为马尔可夫过程 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 四配子检验 | four-gamete test | 无限位点且无重组时，两个双等位位点最多出现三种单倍型；四种同时出现说明两位点之间至少发生过一次重组 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 最少重组事件数 | minimum number of recombination events (R_M) | 由四配子检验的不相容区间求得的样本历史中重组事件数的下界，常远小于实际事件数 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 树序列 | tree sequence | 用节点、边、位点与突变表格记录一串局部树的数据结构；相邻局部树共有的边只存储一次 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 边表 | edge table | 树序列中记录亲子关系的表格，每行表示在某一基因组区间内某节点是另一节点的亲代 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 简化 | simplification | 从指定样本出发向过去追溯，只保留与其祖先有关的节点与边的树序列操作 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 枝统计量 | branch statistic | 由局部树枝长计算的统计量；无限位点模型下，相应位点统计量的期望等于突变率乘以枝统计量 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| Li–Stephens 模型 | Li–Stephens copying model | 把一条单倍型看作其他单倍型片段的不完全拼接、以复制对象的切换表示重组的隐马尔可夫模型；是 Relate 与 tsinfer 的核心组件 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
 
 ## 三 表型进化与适应
 

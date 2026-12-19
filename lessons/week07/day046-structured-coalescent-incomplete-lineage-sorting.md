@@ -195,4 +195,4 @@ Pamilo 与 Nei（1988）把这一分析推广到四个与五个物种，指出�
 
 ---
 
-**上一讲** [Day 045 · 溯祖 III：人口历史与位点频谱（SFS）](day045-demography-site-frequency-spectrum.md) ｜ **下一讲** Day 047 · 带重组的溯祖：ARG 与树序列
+**上一讲** [Day 045 · 溯祖 III：人口历史与位点频谱（SFS）](day045-demography-site-frequency-spectrum.md) ｜ **下一讲** [Day 047 · 带重组的溯祖：ARG 与树序列](day047-coalescent-recombination-arg-tree-sequences.md)
