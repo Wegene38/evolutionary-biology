@@ -487,6 +487,18 @@
 | 简化 | simplification | 从指定样本出发向过去追溯，只保留与其祖先有关的节点与边的树序列操作 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
 | 枝统计量 | branch statistic | 由局部树枝长计算的统计量；无限位点模型下，相应位点统计量的期望等于突变率乘以枝统计量 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
 | Li–Stephens 模型 | Li–Stephens copying model | 把一条单倍型看作其他单倍型片段的不完全拼接、以复制对象的切换表示重组的隐马尔可夫模型；是 Relate 与 tsinfer 的核心组件 | [Day 047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) |
+| 溯祖模拟 | coalescent simulation | 按溯祖过程向过去生成样本的谱系，再在谱系上随机放置中性突变，以得到给定模型下的样本数据 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 祖先模拟 | ancestry simulation | 只生成样本谱系（不含突变的树序列）的模拟步骤；msprime 中对应 sim_ancestry | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 突变模拟 | mutation simulation | 在给定谱系的各条枝上按突变率与突变模型放置突变的模拟步骤；msprime 中对应 sim_mutations | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 倍性 | ploidy | 每个个体所含的染色体组数目，即单倍体基因组的套数；msprime 中默认为 2，同时决定每个样本个体的样本节点数与溯祖的时间尺度 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 有限位点模型 | finite sites model | 允许同一位点发生多次突变的突变模型；msprime 1.0 默认在离散坐标上按 JC69 模型产生突变 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 按长度归一化 | span normalisation | tskit 统计量的默认处理：把结果除以所统计区间的序列长度，得到每单位长度的值 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 位点统计量 | site statistic | 由样本中的变异位点计算的统计量；无限位点模型下其期望等于突变率乘以相应的枝统计量 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| Tajima's D | Tajima's D | 成对差异估计量与 Watterson 估计量之差除以该差值标准差的估计；标准中性模型下均值与方差近似为 0 与 1 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 零分布 | null distribution | 零假设成立时检验统计量的抽样分布；常需由模拟得到，并取决于样本大小、重组与人口史等模型设定 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 蒙特卡罗误差 | Monte Carlo error | 由有限次重复模拟造成的估计误差；均值估计的标准误随重复次数的平方根下降 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 正向模拟 | forward simulation | 从过去到现在逐代模拟群体中全部个体的方法，可以直接纳入选择，但计算量随群体大小与代数增长 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 回溯补全 | recapitation | 用溯祖模拟补全正向模拟起点时尚未合并的谱系，使正向模拟只需覆盖较近的时段 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
 
 ## 三 表型进化与适应
 

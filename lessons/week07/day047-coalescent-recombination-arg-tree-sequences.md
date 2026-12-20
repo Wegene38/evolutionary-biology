@@ -232,4 +232,4 @@ ARG 中的重组事件只有一小部分在数据中留下痕迹。表 2 用模�
 
 ---
 
-**上一讲** [Day 046 · 溯祖 IV：结构化溯祖与不完全谱系分选](day046-structured-coalescent-incomplete-lineage-sorting.md) ｜ **下一讲** Day 048 · 计算实践：用 msprime 模拟溯祖
+**上一讲** [Day 046 · 溯祖 IV：结构化溯祖与不完全谱系分选](day046-structured-coalescent-incomplete-lineage-sorting.md) ｜ **下一讲** [Day 048 · 计算实践：用 msprime 模拟溯祖](day048-msprime-coalescent-simulation.md)

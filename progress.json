@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 47,
-  "last_updated": "2026-12-19",
+  "last_completed_day": 48,
+  "last_updated": "2026-12-20",
   "history": [
     {
       "day": 1,
@@ -241,6 +241,11 @@
       "day": 47,
       "date": "2026-12-19",
       "file": "lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md"
+    },
+    {
+      "day": 48,
+      "date": "2026-12-20",
+      "file": "lessons/week07/day048-msprime-coalescent-simulation.md"
     }
   ]
 }

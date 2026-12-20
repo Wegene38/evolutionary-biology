@@ -51,3 +51,4 @@
 | [045](week07/day045-demography-site-frequency-spectrum.md) | 2026-12-17 | 第 7 周 | 讲授 | 溯祖 III：人口历史与位点频谱（SFS） |
 | [046](week07/day046-structured-coalescent-incomplete-lineage-sorting.md) | 2026-12-18 | 第 7 周 | 讲授 | 溯祖 IV：结构化溯祖与不完全谱系分选 |
 | [047](week07/day047-coalescent-recombination-arg-tree-sequences.md) | 2026-12-19 | 第 7 周 | 讲授 | 带重组的溯祖：ARG 与树序列 |
+| [048](week07/day048-msprime-coalescent-simulation.md) | 2026-12-20 | 第 7 周 | 讲授 | 计算实践：用 msprime 模拟溯祖 |
