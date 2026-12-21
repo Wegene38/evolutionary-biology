@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 48,
-  "last_updated": "2026-12-20",
+  "last_completed_day": 49,
+  "last_updated": "2026-12-21",
   "history": [
     {
       "day": 1,
@@ -246,6 +246,11 @@
       "day": 48,
       "date": "2026-12-20",
       "file": "lessons/week07/day048-msprime-coalescent-simulation.md"
+    },
+    {
+      "day": 49,
+      "date": "2026-12-21",
+      "file": "lessons/week07/day049-week07-review.md"
     }
   ]
 }

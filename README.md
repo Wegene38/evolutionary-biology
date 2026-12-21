@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **48 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **49 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -98,6 +98,7 @@
 | [046](lessons/week07/day046-structured-coalescent-incomplete-lineage-sorting.md) | 2026-12-18 | 溯祖 IV：结构化溯祖与不完全谱系分选 |
 | [047](lessons/week07/day047-coalescent-recombination-arg-tree-sequences.md) | 2026-12-19 | 带重组的溯祖：ARG 与树序列 |
 | [048](lessons/week07/day048-msprime-coalescent-simulation.md) | 2026-12-20 | 计算实践：用 msprime 模拟溯祖 |
+| [049](lessons/week07/day049-week07-review.md) | 2026-12-21 | 第 7 周复盘：溯祖理论 |
 
 ---
 

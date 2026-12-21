@@ -271,4 +271,4 @@ D 偏离的方向取决于瓶颈距今多久。表 3 保持瓶颈的强度与持
 
 ---
 
-**上一讲** [Day 047 · 带重组的溯祖：ARG 与树序列](day047-coalescent-recombination-arg-tree-sequences.md) ｜ **下一讲** Day 049 · 第 7 周复盘
+**上一讲** [Day 047 · 带重组的溯祖：ARG 与树序列](day047-coalescent-recombination-arg-tree-sequences.md) ｜ **下一讲** [Day 049 · 第 7 周复盘：溯祖理论](day049-week07-review.md)
