@@ -201,4 +201,4 @@ flowchart TD
 
 ---
 
-**下周预告** 第 8 周 · 中性理论、近中性理论与连锁选择（Day 050：中性理论与分子钟）
+**下周预告** 第 8 周 · 中性理论、近中性理论与连锁选择（[Day 050：中性理论与分子钟](../week08/day050-neutral-theory-molecular-clock.md)）

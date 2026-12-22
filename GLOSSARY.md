@@ -499,6 +499,18 @@
 | 蒙特卡罗误差 | Monte Carlo error | 由有限次重复模拟造成的估计误差；均值估计的标准误随重复次数的平方根下降 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
 | 正向模拟 | forward simulation | 从过去到现在逐代模拟群体中全部个体的方法，可以直接纳入选择，但计算量随群体大小与代数增长 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
 | 回溯补全 | recapitation | 用溯祖模拟补全正向模拟起点时尚未合并的谱系，使正向模拟只需覆盖较近的时段 | [Day 048](lessons/week07/day048-msprime-coalescent-simulation.md) |
+| 泊松钟 | Poisson clock | 替代以恒定速率独立发生、各谱系的替代数服从泊松分布的分子钟模型 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 离散指数 | index of dispersion | 计数的方差与均值之比；泊松过程下等于 1，用于检验分子钟是否过度离散 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 过度离散的分子钟 | overdispersed molecular clock | 各谱系替代数的方差大于泊松期望，即离散指数大于 1 的分子钟 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 阵发性分子钟 | episodic molecular clock | Gillespie 提出的观点：蛋白质进化由短暂的快速进化与漫长的缓慢进化交替组成，因而替代数过度离散 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 谱系效应 | lineage effect | 不同谱系之间替代速率的系统差异，例如世代时间或每代突变率不同造成的差异；会使替代数过度离散 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 世代时间效应 | generation-time effect | 世代较短的谱系每年积累更多中性替代的现象，源于中性替代速率按代而非按年恒定 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 基因分化时间 | gene divergence time | 分别取自两个物种的两条序列追溯到共同祖先的时间；等于物种分化时间加上祖先群体中的溯祖时间 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 多重替代 | multiple hits | 同一位点上发生不止一次的替代，使观测到的差异比例低于实际替代数，需要用替代模型校正 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 世代重叠 | overlapping generations | 不同年龄的个体同时存在并繁殖的生活史；与群体大小波动同时存在时，中性替代速率可以依赖群体大小 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 适应性替代比例 | proportion of adaptive substitutions | 种间非同义替代中由正选择固定者所占的比例，记为 α，常用 MK 类方法估计 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 适应性替代速率 | rate of adaptive substitution | 以中性替代速率为单位的适应性非同义替代速率，记为 ωa，等于 α 与 dN/dS 之积 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 中性论–选择论之争 | neutralist–selectionist debate | 关于分子水平的替代与多态主要由漂变还是由选择决定的长期争论 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
 
 ## 三 表型进化与适应
 

@@ -53,3 +53,4 @@
 | [047](week07/day047-coalescent-recombination-arg-tree-sequences.md) | 2026-12-19 | 第 7 周 | 讲授 | 带重组的溯祖：ARG 与树序列 |
 | [048](week07/day048-msprime-coalescent-simulation.md) | 2026-12-20 | 第 7 周 | 讲授 | 计算实践：用 msprime 模拟溯祖 |
 | [049](week07/day049-week07-review.md) | 2026-12-21 | 第 7 周 | 复盘 | 第 7 周复盘：溯祖理论 |
+| [050](week08/day050-neutral-theory-molecular-clock.md) | 2026-12-22 | 第 8 周 | 讲授 | 中性理论与分子钟 |
