@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 50,
-  "last_updated": "2026-12-22",
+  "last_completed_day": 51,
+  "last_updated": "2026-12-23",
   "history": [
     {
       "day": 1,
@@ -256,6 +256,11 @@
       "day": 50,
       "date": "2026-12-22",
       "file": "lessons/week08/day050-neutral-theory-molecular-clock.md"
+    },
+    {
+      "day": 51,
+      "date": "2026-12-23",
+      "file": "lessons/week08/day051-nearly-neutral-theory.md"
     }
   ]
 }

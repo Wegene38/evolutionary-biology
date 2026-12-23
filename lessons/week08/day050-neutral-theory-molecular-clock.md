@@ -241,4 +241,4 @@ Day 004 第 2.5 节概述了这场争论的历史。基因组数据没有终结�
 
 ---
 
-**上一讲** [Day 049 · 第 7 周复盘：溯祖理论](../week07/day049-week07-review.md) ｜ **下一讲** Day 051 · 近中性理论
+**上一讲** [Day 049 · 第 7 周复盘：溯祖理论](../week07/day049-week07-review.md) ｜ **下一讲** [Day 051 · 近中性理论](day051-nearly-neutral-theory.md)

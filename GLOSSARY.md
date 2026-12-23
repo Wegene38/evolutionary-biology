@@ -511,6 +511,14 @@
 | 适应性替代比例 | proportion of adaptive substitutions | 种间非同义替代中由正选择固定者所占的比例，记为 α，常用 MK 类方法估计 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
 | 适应性替代速率 | rate of adaptive substitution | 以中性替代速率为单位的适应性非同义替代速率，记为 ωa，等于 α 与 dN/dS 之积 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
 | 中性论–选择论之争 | neutralist–selectionist debate | 关于分子水平的替代与多态主要由漂变还是由选择决定的长期争论 | [Day 050](lessons/week08/day050-neutral-theory-molecular-clock.md) |
+| 有效中性突变率 | effectively neutral mutation rate | Kimura（1979）模型中有害效应小于 1/(2Nₑ) 的突变的产生速率；在伽马分布的效应模型下约与 Nₑ 的 −β 次方成正比 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 选择效率 | efficacy of selection | 选择相对于漂变决定突变命运的程度，取决于 Nₑs 而非 s；对效应各异的一类突变，表现为其中受到有效选择者所占的比例 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 适合度效应分布的形状参数 | shape parameter of the DFE | 伽马分布的适合度效应模型中的参数 β；β 越小，有害效应跨越的数量级越多，替代速率与 πN/πS 随 Nₑ 的变化越平缓（约为 Nₑ 的 −β 次方） | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 中性指数 | neutrality index | 非同义与同义多态之比除以非同义与同义分化之比；严格中性时为 1，轻微有害突变使其大于 1 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 非同义与同义多样性之比 | πN/πS ratio | 群体内非同义位点与同义位点的核苷酸多样性之比；常用作净化选择效率的度量，近中性理论预测它随 Nₑ 增大而下降 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 回归稀释 | regression dilution | 自变量含有与因变量无关的变异（如测量误差或与 Nₑ 无关的突变率变异）时，最小二乘斜率的绝对值被低估的现象 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 基因组复杂性 | genome complexity | 基因数目、内含子、移动元件等基因组结构特征的总称；Lynch 与 Conery（2003）认为其增加主要是长期 Nₑ 较小的被动结果 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 系统发育独立对比 | phylogenetically independent contrasts | Felsenstein（1985）提出的比较方法：以系统发育树上姐妹分支之间按枝长标准化的差值作为独立的数据点，校正物种之间因共同祖先造成的非独立性 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
 
 ## 三 表型进化与适应
 
