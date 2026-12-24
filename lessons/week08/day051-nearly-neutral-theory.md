@@ -258,4 +258,4 @@ Lynch 与 Conery 的证据是跨物种的相关性。然而，物种因共同祖
 
 ---
 
-**上一讲** [Day 050 · 中性理论与分子钟](day050-neutral-theory-molecular-clock.md) ｜ **下一讲** Day 052 · 遗传搭车与选择清除
+**上一讲** [Day 050 · 中性理论与分子钟](day050-neutral-theory-molecular-clock.md) ｜ **下一讲** [Day 052 · 遗传搭车与选择清除](day052-genetic-hitchhiking-selective-sweeps.md)

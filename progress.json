@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 51,
-  "last_updated": "2026-12-23",
+  "last_completed_day": 52,
+  "last_updated": "2026-12-24",
   "history": [
     {
       "day": 1,
@@ -261,6 +261,11 @@
       "day": 51,
       "date": "2026-12-23",
       "file": "lessons/week08/day051-nearly-neutral-theory.md"
+    },
+    {
+      "day": 52,
+      "date": "2026-12-24",
+      "file": "lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md"
     }
   ]
 }

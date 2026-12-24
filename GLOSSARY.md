@@ -519,6 +519,13 @@
 | 回归稀释 | regression dilution | 自变量含有与因变量无关的变异（如测量误差或与 Nₑ 无关的突变率变异）时，最小二乘斜率的绝对值被低估的现象 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
 | 基因组复杂性 | genome complexity | 基因数目、内含子、移动元件等基因组结构特征的总称；Lynch 与 Conery（2003）认为其增加主要是长期 Nₑ 较小的被动结果 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
 | 系统发育独立对比 | phylogenetically independent contrasts | Felsenstein（1985）提出的比较方法：以系统发育树上姐妹分支之间按枝长标准化的差值作为独立的数据点，校正物种之间因共同祖先造成的非独立性 | [Day 051](lessons/week08/day051-nearly-neutral-theory.md) |
+| 遗传搭车 | genetic hitchhiking | 中性等位基因因与受选择位点紧密连锁而随之改变频率的现象；Maynard Smith 与 Haigh（1974）称之为搭车效应 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 选择清除 | selective sweep | 有利等位基因迅速上升至固定、使连锁区域的中性多样性降低的过程及其留下的印记；不同于净化选择对有害突变的清除（purging） | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 硬清除 | hard sweep | 所有有利等位基因拷贝都追溯到同一个新产生的突变的清除；与来自常备变异或多次起源的软清除相对 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 选择背景 | selective background | 结构化溯祖中按受选择位点上的等位基因划分的染色体类别；中性位点的谱系经重组在背景之间转移 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 逃逸概率 | escape probability | 连锁中性位点的谱系在清除期间经重组转入原有等位基因背景、因而不追溯到最初突变染色体的概率；不逃逸的概率约为 (2Ns)^(−2r/s) | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 清除半宽 | sweep half-width | 清除结束时杂合度降为原来一半处与受选择位点之间的重组率，经典近似为 s·ln2 / [4·ln(2Ns)]；除以每碱基重组率即得以碱基计的宽度 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 循环清除 | recurrent sweeps | 基因组中反复发生的选择清除；简单模型中多样性与局部重组率 c 的关系为 c/(c + α)，α 由清除速率与选择强度决定 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
 
 ## 三 表型进化与适应
 
