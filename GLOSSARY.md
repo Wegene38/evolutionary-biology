@@ -526,6 +526,13 @@
 | 逃逸概率 | escape probability | 连锁中性位点的谱系在清除期间经重组转入原有等位基因背景、因而不追溯到最初突变染色体的概率；不逃逸的概率约为 (2Ns)^(−2r/s) | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
 | 清除半宽 | sweep half-width | 清除结束时杂合度降为原来一半处与受选择位点之间的重组率，经典近似为 s·ln2 / [4·ln(2Ns)]；除以每碱基重组率即得以碱基计的宽度 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
 | 循环清除 | recurrent sweeps | 基因组中反复发生的选择清除；简单模型中多样性与局部重组率 c 的关系为 c/(c + α)，α 由清除速率与选择强度决定 | [Day 052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) |
+| 背景选择 | background selection | 净化选择清除反复产生的有害突变时，连带降低与之连锁的中性位点多样性的过程；Charlesworth、Morgan 与 Charlesworth（1993）提出 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| 无突变类 | mutation-free class | 不携带有害突变的配子或染色体；突变–选择平衡时其频率约为 exp[−U/(2hs)]，在不重组的区域中决定中性位点的有效群体大小 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| B 值 | B value | 连锁选择（通常指背景选择）下的中性多样性与无连锁选择时之比，亦即局部有效群体大小与 Nₑ 之比 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| B 图 | B map | 根据受选择元件的分布与遗传图谱，对基因组中每个位点预测的 B 值 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| 长期贡献 | long-term contribution | 一条染色体上的等位基因在遥远未来留下的后代数相对于平均值的期望；其方差降低连锁中性位点的有效群体大小 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| Hill–Robertson 干扰 | Hill–Robertson interference | 有限群体中连锁位点上的选择相互削弱的现象；源于漂变产生的随机连锁不平衡，可由重组解除 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| 连锁选择 | linked selection | 选择通过连锁改变邻近位点多样性与进化的各种过程的统称，主要包括选择清除与背景选择 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
 
 ## 三 表型进化与适应
 

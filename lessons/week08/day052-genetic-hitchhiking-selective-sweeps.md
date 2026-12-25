@@ -241,4 +241,4 @@ $$\frac{\pi}{\theta} = \frac{1}{1 + 2N\lambda} = \frac{c}{c + \alpha}, \qquad \a
 
 ---
 
-**上一讲** [Day 051 · 近中性理论](day051-nearly-neutral-theory.md) ｜ **下一讲** Day 053 · 背景选择与 Hill–Robertson 干扰
+**上一讲** [Day 051 · 近中性理论](day051-nearly-neutral-theory.md) ｜ **下一讲** [Day 053 · 背景选择与 Hill–Robertson 干扰](day053-background-selection-hill-robertson-interference.md)

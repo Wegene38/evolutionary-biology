@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 52,
-  "last_updated": "2026-12-24",
+  "last_completed_day": 53,
+  "last_updated": "2026-12-25",
   "history": [
     {
       "day": 1,
@@ -266,6 +266,11 @@
       "day": 52,
       "date": "2026-12-24",
       "file": "lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md"
+    },
+    {
+      "day": 53,
+      "date": "2026-12-25",
+      "file": "lessons/week08/day053-background-selection-hill-robertson-interference.md"
     }
   ]
 }

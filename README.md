@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **52 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **53 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -102,6 +102,7 @@
 | [050](lessons/week08/day050-neutral-theory-molecular-clock.md) | 2026-12-22 | 中性理论与分子钟 |
 | [051](lessons/week08/day051-nearly-neutral-theory.md) | 2026-12-23 | 近中性理论 |
 | [052](lessons/week08/day052-genetic-hitchhiking-selective-sweeps.md) | 2026-12-24 | 遗传搭车与选择清除 |
+| [053](lessons/week08/day053-background-selection-hill-robertson-interference.md) | 2026-12-25 | 背景选择与 Hill–Robertson 干扰 |
 
 ---
 
