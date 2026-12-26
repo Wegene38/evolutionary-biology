@@ -533,6 +533,10 @@
 | 长期贡献 | long-term contribution | 一条染色体上的等位基因在遥远未来留下的后代数相对于平均值的期望；其方差降低连锁中性位点的有效群体大小 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
 | Hill–Robertson 干扰 | Hill–Robertson interference | 有限群体中连锁位点上的选择相互削弱的现象；源于漂变产生的随机连锁不平衡，可由重组解除 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
 | 连锁选择 | linked selection | 选择通过连锁改变邻近位点多样性与进化的各种过程的统称，主要包括选择清除与背景选择 | [Day 053](lessons/week08/day053-background-selection-hill-robertson-interference.md) |
+| Lewontin 悖论 | Lewontin's paradox | 又称变异悖论（paradox of variation）：物种间中性多样性的变化范围远窄于普查群体大小的变化范围，与 π = 4Nₑμ 的简单中性预期不符的现象 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
+| 遗传牵引 | genetic draft | 选择替换在紧密连锁的中性位点上诱发的类似漂变的随机变化；Gillespie（2000）命名，其强度主要取决于清除的速率而非群体大小 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
+| 伪搭车模型 | pseudohitchhiking model | Gillespie 用来近似循环搭车效应的单位点模型；其溯祖在每个节点上有随机数目的分支 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
+| 弛豫时间 | relaxation time | 群体大小改变后，中性多样性与新平衡值之差按指数衰减的时间常数；对成对多样性而言为新的有效大小的 2 倍代数 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
 
 ## 三 表型进化与适应
 

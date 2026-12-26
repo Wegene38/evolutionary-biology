@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 53,
-  "last_updated": "2026-12-25",
+  "last_completed_day": 54,
+  "last_updated": "2026-12-26",
   "history": [
     {
       "day": 1,
@@ -271,6 +271,11 @@
       "day": 53,
       "date": "2026-12-25",
       "file": "lessons/week08/day053-background-selection-hill-robertson-interference.md"
+    },
+    {
+      "day": 54,
+      "date": "2026-12-26",
+      "file": "lessons/week08/day054-lewontins-paradox.md"
     }
   ]
 }

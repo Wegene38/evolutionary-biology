@@ -249,4 +249,4 @@ B 较低的区域，祖先多态贡献的分化较少；$T$ 与 $2N_{\mathrm{anc
 
 ---
 
-**上一讲** [Day 052 · 遗传搭车与选择清除](day052-genetic-hitchhiking-selective-sweeps.md) ｜ **下一讲** Day 054 · Lewontin 悖论
+**上一讲** [Day 052 · 遗传搭车与选择清除](day052-genetic-hitchhiking-selective-sweeps.md) ｜ **下一讲** [Day 054 · Lewontin 悖论](day054-lewontins-paradox.md)

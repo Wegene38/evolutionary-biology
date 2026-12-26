@@ -57,3 +57,4 @@
 | [051](week08/day051-nearly-neutral-theory.md) | 2026-12-23 | 第 8 周 | 讲授 | 近中性理论 |
 | [052](week08/day052-genetic-hitchhiking-selective-sweeps.md) | 2026-12-24 | 第 8 周 | 讲授 | 遗传搭车与选择清除 |
 | [053](week08/day053-background-selection-hill-robertson-interference.md) | 2026-12-25 | 第 8 周 | 讲授 | 背景选择与 Hill–Robertson 干扰 |
+| [054](week08/day054-lewontins-paradox.md) | 2026-12-26 | 第 8 周 | 讲授 | Lewontin 悖论 |
