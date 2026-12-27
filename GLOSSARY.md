@@ -537,6 +537,12 @@
 | 遗传牵引 | genetic draft | 选择替换在紧密连锁的中性位点上诱发的类似漂变的随机变化；Gillespie（2000）命名，其强度主要取决于清除的速率而非群体大小 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
 | 伪搭车模型 | pseudohitchhiking model | Gillespie 用来近似循环搭车效应的单位点模型；其溯祖在每个节点上有随机数目的分支 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
 | 弛豫时间 | relaxation time | 群体大小改变后，中性多样性与新平衡值之差按指数衰减的时间常数；对成对多样性而言为新的有效大小的 2 倍代数 | [Day 054](lessons/week08/day054-lewontins-paradox.md) |
+| Muller 棘轮 | Muller's ratchet | 无性或不重组的群体中，最少突变类因漂变丢失而不能经重组再生，有害突变由此不可逆地积累的过程 | [Day 055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) |
+| 最少突变类 | least-loaded class | 群体中携带有害突变最少的一类个体；单倍体无性群体平衡时其个体数约为 n₀ = N·exp(−U/s)，是决定棘轮速度的关键参数 | [Day 055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) |
+| Fisher–Muller 假说 | Fisher–Muller hypothesis | 重组能把出现在不同个体中的有利突变组合到同一基因组中，从而加快适应的假说 | [Day 055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) |
+| 克隆干扰 | clonal interference | 无性群体中出现在不同谱系的有利突变相互竞争，降低彼此的固定概率并减慢适应的现象 | [Day 055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) |
+| 重组修饰子 | recombination modifier | 改变重组率而本身不直接影响适合度的等位基因；只能通过与受选择位点的关联（搭车）而改变频率 | [Day 055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) |
+| 突变确定性假说 | mutational deterministic hypothesis | Kondrashov 的假说：若每个基因组每代的有害突变率大于 1，且有害突变之间存在协同上位，有性群体能更有效地清除有害突变，有性生殖由此得以维持 | [Day 055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) |
 
 ## 三 表型进化与适应
 
