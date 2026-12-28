@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **55 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **56 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -105,6 +105,7 @@
 | [053](lessons/week08/day053-background-selection-hill-robertson-interference.md) | 2026-12-25 | 背景选择与 Hill–Robertson 干扰 |
 | [054](lessons/week08/day054-lewontins-paradox.md) | 2026-12-26 | Lewontin 悖论 |
 | [055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) | 2026-12-27 | 重组的进化：遗传学理论 |
+| [056](lessons/week08/day056-week08-review.md) | 2026-12-28 | 第 8 周复盘：中性理论、近中性理论与连锁选择 |
 
 ---
 

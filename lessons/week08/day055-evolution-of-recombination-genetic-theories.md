@@ -238,4 +238,4 @@ Day 053 第 3.2 节说明，有限群体中的漂变会在受选择位点之间�
 
 ---
 
-**上一讲** [Day 054 · Lewontin 悖论](day054-lewontins-paradox.md) ｜ **下一讲** Day 056 · 第 8 周复盘
+**上一讲** [Day 054 · Lewontin 悖论](day054-lewontins-paradox.md) ｜ **下一讲** [Day 056 · 第 8 周复盘：中性理论、近中性理论与连锁选择](day056-week08-review.md)

@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 55,
-  "last_updated": "2026-12-27",
+  "last_completed_day": 56,
+  "last_updated": "2026-12-28",
   "history": [
     {
       "day": 1,
@@ -281,6 +281,11 @@
       "day": 55,
       "date": "2026-12-27",
       "file": "lessons/week08/day055-evolution-of-recombination-genetic-theories.md"
+    },
+    {
+      "day": 56,
+      "date": "2026-12-28",
+      "file": "lessons/week08/day056-week08-review.md"
     }
   ]
 }
