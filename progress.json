@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 56,
-  "last_updated": "2026-12-28",
+  "last_completed_day": 57,
+  "last_updated": "2026-12-29",
   "history": [
     {
       "day": 1,
@@ -286,6 +286,11 @@
       "day": 56,
       "date": "2026-12-28",
       "file": "lessons/week08/day056-week08-review.md"
+    },
+    {
+      "day": 57,
+      "date": "2026-12-29",
+      "file": "lessons/week09/day057-quantitative-traits-polygenic-inheritance.md"
     }
   ]
 }

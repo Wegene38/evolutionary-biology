@@ -60,3 +60,4 @@
 | [054](week08/day054-lewontins-paradox.md) | 2026-12-26 | 第 8 周 | 讲授 | Lewontin 悖论 |
 | [055](week08/day055-evolution-of-recombination-genetic-theories.md) | 2026-12-27 | 第 8 周 | 讲授 | 重组的进化：遗传学理论 |
 | [056](week08/day056-week08-review.md) | 2026-12-28 | 第 8 周 | 复盘 | 第 8 周复盘：中性理论、近中性理论与连锁选择 |
+| [057](week09/day057-quantitative-traits-polygenic-inheritance.md) | 2026-12-29 | 第 9 周 | 讲授 | 数量性状与多基因遗传 |

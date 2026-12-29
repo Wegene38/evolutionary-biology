@@ -215,4 +215,4 @@ flowchart TD
 
 ---
 
-**下周预告** 第 9 周 · 数量遗传学（Day 057：数量性状与多基因遗传）
+**下周预告** 第 9 周 · 数量遗传学（[Day 057：数量性状与多基因遗传](../week09/day057-quantitative-traits-polygenic-inheritance.md)）

@@ -548,6 +548,19 @@
 
 | 中文 | English | 释义 | 首次出现 |
 |---|---|---|---|
+| 数量性状 | quantitative trait | 表型值在群体中连续分布或可取许多个值的性状，通常受许多位点与环境共同影响 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 多基因遗传 | polygenic inheritance | 一个性状受许多位点共同影响、每个位点效应通常较小的遗传方式 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 中亲值 | mid-parent value | 父母表型值的平均 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 向均值回归 | regression toward the mean | 子代偏离群体平均的幅度平均小于中亲值偏离幅度的现象；Galton 称之为向平庸回归 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 纯系 | pure line | 一株自花授粉植物经连续自交得到、遗传上近乎同质的后代；其内部的表型变异不遗传 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 分离方差 | segregation variance | 杂交后代中因各位点重新分离而产生的遗传方差，可由 F2 与 F1 的表型方差之差估计 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| Castle–Wright 估计量 | Castle–Wright estimator | 由两个系的均值差与分离方差估计有效因子数的方法；效应不等、方向相反或位点连锁时偏低，只给出位点数的下限 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 易患性–阈值模型 | liability-threshold model | 假设离散性状（如发病）背后有一个连续分布、不可直接观察的易患性，易患性超过阈值者表现该性状的模型 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 无穷小模型 | infinitesimal model | 家庭内子代遗传值服从以双亲平均为中心、方差与双亲性状值无关的正态分布的模型；可作为大量微效加性位点的极限导出 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 孟德尔抽样方差 | Mendelian sampling variance | 子代育种值偏离双亲育种值平均值的方差；无近交时为基础群体加性遗传方差的一半，不受选择影响 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 基因方差 | genic variance | 位点处于连锁平衡时的加性遗传方差，即各位点方差贡献之和 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| Bulmer 效应 | Bulmer effect | 定向选择在位点之间产生负的连锁不平衡，使加性遗传方差低于基因方差的现象；停止选择后随重组消退 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 全基因模型 | omnigenic model | Boyle 等提出的假说：在相关细胞中表达的几乎所有基因都可通过调控网络影响少数核心基因，从而对复杂性状有微小贡献 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
 
 ## 四 物种与物种形成
 
