@@ -561,6 +561,21 @@
 | 基因方差 | genic variance | 位点处于连锁平衡时的加性遗传方差，即各位点方差贡献之和 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
 | Bulmer 效应 | Bulmer effect | 定向选择在位点之间产生负的连锁不平衡，使加性遗传方差低于基因方差的现象；停止选择后随重组消退 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
 | 全基因模型 | omnigenic model | Boyle 等提出的假说：在相关细胞中表达的几乎所有基因都可通过调控网络影响少数核心基因，从而对复杂性状有微小贡献 | [Day 057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) |
+| 基因型值 | genotypic value | 具有某一基因型的个体在给定环境范围内的平均表型，常以相对于群体均值或纯合子中点的偏差表示 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 表型方差 | phenotypic variance | 群体中个体表型值的方差，可分解为遗传方差、环境方差以及二者的协方差与互作项 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 遗传方差 | genotypic variance | 基因型值的方差；随机交配与连锁平衡下等于加性、显性与上位方差之和 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 环境方差 | environmental variance | 表型方差中由环境偏差造成的部分，包括发育中的随机扰动与测量误差 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 平均效应 | average effect (of allele substitution) | 在群体中随机把一个等位基因替换为另一个时基因型值的期望变化，等于基因型值对该等位基因拷贝数的回归斜率，随等位基因频率而变 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 育种值 | breeding value | 个体所携等位基因的平均效应之和（以群体均值为基准），等于该个体与随机配偶所生子代期望偏差的两倍 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 显性偏差 | dominance deviation | 基因型值中不能由所含等位基因的平均效应相加解释的部分，来自同一位点两个等位基因的交互 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 加性遗传方差 | additive genetic variance | 育种值的方差，决定亲子相似性与对选择的响应 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 显性方差 | dominance variance | 显性偏差的方差 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 上位方差 | epistatic variance | 位点间交互偏差的方差，可再分为加性 × 加性、加性 × 显性、显性 × 显性等成分 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 基因型–环境协方差 | genotype–environment covariance | 基因型值与环境偏差之间的协方差，出现在不同基因型的个体系统地处于不同环境时 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 广义遗传力 | broad-sense heritability | 遗传方差占表型方差的比例 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 狭义遗传力 | narrow-sense heritability | 加性遗传方差占表型方差的比例，等于育种值对表型的回归斜率 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 加性遗传变异系数 | coefficient of additive genetic variation | 加性遗传标准差与性状均值之比，常以百分数表示 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 可进化性 | evolvability (mean-scaled additive variance) | 加性遗传方差除以性状均值的平方，可理解为单位强度选择下每代均值的期望比例变化 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
 
 ## 四 物种与物种形成
 

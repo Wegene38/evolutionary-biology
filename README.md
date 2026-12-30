@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **57 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **58 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -107,6 +107,7 @@
 | [055](lessons/week08/day055-evolution-of-recombination-genetic-theories.md) | 2026-12-27 | 重组的进化：遗传学理论 |
 | [056](lessons/week08/day056-week08-review.md) | 2026-12-28 | 第 8 周复盘：中性理论、近中性理论与连锁选择 |
 | [057](lessons/week09/day057-quantitative-traits-polygenic-inheritance.md) | 2026-12-29 | 数量性状与多基因遗传 |
+| [058](lessons/week09/day058-variance-components-heritability.md) | 2026-12-30 | 方差分解与遗传力 |
 
 ---
 
