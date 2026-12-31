@@ -262,4 +262,4 @@ $\beta_\mu = \beta\mu$ 为均值标准化的选择梯度。若所选的"性状"�
 
 ---
 
-**上一讲** [Day 057 · 数量性状与多基因遗传](day057-quantitative-traits-polygenic-inheritance.md) ｜ **下一讲** Day 059 · 亲属相似性与遗传力估计
+**上一讲** [Day 057 · 数量性状与多基因遗传](day057-quantitative-traits-polygenic-inheritance.md) ｜ **下一讲** [Day 059 · 亲属相似性与遗传力估计](day059-resemblance-relatives-heritability-estimation.md)

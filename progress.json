@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 58,
-  "last_updated": "2026-12-30",
+  "last_completed_day": 59,
+  "last_updated": "2026-12-31",
   "history": [
     {
       "day": 1,
@@ -296,6 +296,11 @@
       "day": 58,
       "date": "2026-12-30",
       "file": "lessons/week09/day058-variance-components-heritability.md"
+    },
+    {
+      "day": 59,
+      "date": "2026-12-31",
+      "file": "lessons/week09/day059-resemblance-relatives-heritability-estimation.md"
     }
   ]
 }

@@ -576,6 +576,21 @@
 | 狭义遗传力 | narrow-sense heritability | 加性遗传方差占表型方差的比例，等于育种值对表型的回归斜率 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
 | 加性遗传变异系数 | coefficient of additive genetic variation | 加性遗传标准差与性状均值之比，常以百分数表示 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
 | 可进化性 | evolvability (mean-scaled additive variance) | 加性遗传方差除以性状均值的平方，可理解为单位强度选择下每代均值的期望比例变化 | [Day 058](lessons/week09/day058-variance-components-heritability.md) |
+| 亲属相似性 | resemblance between relatives | 亲属之间表型的协方差或相关，来自共享的同源相同等位基因与共享的环境 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 共同环境方差 | common environment variance | 由一起长大的亲属所共享的环境造成的表型方差，使这些亲属之间的协方差增大 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 母体效应 | maternal effect | 母亲通过基因以外的途径（如营养供给与抚育）对子代表型的影响，使母子与同母同胞更相似 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 交叉抚育 | cross-fostering | 把子代交换到不同的家庭中养育，使遗传亲缘与共享环境分离的实验设计 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 亲子回归 | parent–offspring regression | 子代表型对亲本表型的回归；对中亲值的斜率估计狭义遗传力，对单亲的斜率估计其一半 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 半同胞设计 | half-sib design | 每个父本与多个母本交配的巢式设计，由父本间方差分量（等于四分之一加性方差）估计遗传力 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 组内相关系数 | intraclass correlation | 同一组成员之间的相关，等于组间方差分量占总方差的比例 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 双生子设计 | twin design | 比较同卵与异卵双生子的相似性，以估计遗传方差与共同环境方差的设计 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 等环境假设 | equal environments assumption | 双生子设计的假定：同卵与异卵双生子共享环境的程度相同 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 动物模型 | animal model | 以每个个体的育种值为随机效应、以系谱亲缘描述其协方差的线性混合模型，可利用任意结构的系谱 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 加性亲缘关系矩阵 | additive (numerator) relationship matrix | 由系谱计算的矩阵，非对角元素为两倍亲缘系数，对角元素为 1 加个体的近交系数 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 约束最大似然 | restricted maximum likelihood (REML) | 用不含固定效应的误差对比的似然估计方差组分的方法，考虑了估计固定效应所损失的自由度 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 最佳线性无偏预测 | best linear unbiased prediction (BLUP) | 在给定方差组分时预测随机效应（如育种值）的方法；预测值向均值收缩，并带有不确定性 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| SNP 遗传力 | SNP heritability | 全部已分型 SNP 共同解释的表型方差比例，通常由无亲缘个体的基因组亲缘矩阵估计 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 遗传力缺失 | missing heritability | 全基因组关联研究中显著位点所解释的方差远小于由亲属估计的遗传力这一差距 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
 
 ## 四 物种与物种形成
 

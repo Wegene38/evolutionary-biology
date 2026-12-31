@@ -62,3 +62,4 @@
 | [056](week08/day056-week08-review.md) | 2026-12-28 | 第 8 周 | 复盘 | 第 8 周复盘：中性理论、近中性理论与连锁选择 |
 | [057](week09/day057-quantitative-traits-polygenic-inheritance.md) | 2026-12-29 | 第 9 周 | 讲授 | 数量性状与多基因遗传 |
 | [058](week09/day058-variance-components-heritability.md) | 2026-12-30 | 第 9 周 | 讲授 | 方差分解与遗传力 |
+| [059](week09/day059-resemblance-relatives-heritability-estimation.md) | 2026-12-31 | 第 9 周 | 讲授 | 亲属相似性与遗传力估计 |
