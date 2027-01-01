@@ -307,4 +307,4 @@ $$h^2_{\mathrm{SNP}} = \frac{\sigma_g^2}{\sigma_g^2 + \sigma_E^2},$$
 
 ---
 
-**上一讲** [Day 058 · 方差分解与遗传力](day058-variance-components-heritability.md) ｜ **下一讲** Day 060 · 育种者方程与选择响应
+**上一讲** [Day 058 · 方差分解与遗传力](day058-variance-components-heritability.md) ｜ **下一讲** [Day 060 · 育种者方程与选择响应](day060-breeders-equation-selection-response.md)

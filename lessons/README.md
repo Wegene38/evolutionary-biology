@@ -63,3 +63,4 @@
 | [057](week09/day057-quantitative-traits-polygenic-inheritance.md) | 2026-12-29 | 第 9 周 | 讲授 | 数量性状与多基因遗传 |
 | [058](week09/day058-variance-components-heritability.md) | 2026-12-30 | 第 9 周 | 讲授 | 方差分解与遗传力 |
 | [059](week09/day059-resemblance-relatives-heritability-estimation.md) | 2026-12-31 | 第 9 周 | 讲授 | 亲属相似性与遗传力估计 |
+| [060](week09/day060-breeders-equation-selection-response.md) | 2027-01-01 | 第 9 周 | 讲授 | 育种者方程与选择响应 |

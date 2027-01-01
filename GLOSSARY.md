@@ -591,6 +591,20 @@
 | 最佳线性无偏预测 | best linear unbiased prediction (BLUP) | 在给定方差组分时预测随机效应（如育种值）的方法；预测值向均值收缩，并带有不确定性 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
 | SNP 遗传力 | SNP heritability | 全部已分型 SNP 共同解释的表型方差比例，通常由无亲缘个体的基因组亲缘矩阵估计 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
 | 遗传力缺失 | missing heritability | 全基因组关联研究中显著位点所解释的方差远小于由亲属估计的遗传力这一差距 | [Day 059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) |
+| 育种者方程 | breeder's equation | 一代选择的响应等于狭义遗传力与选择差之积（R = h²S）；要求亲子回归为线性，且适合度只通过所测性状起作用 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 选择差 | selection differential | 按后代数加权的被选亲本平均表型与选择前群体均值之差，等于表型与相对适合度的协方差 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 选择响应 | response to selection | 子代平均表型与亲代选择前平均表型之差 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 选择强度 | selection intensity | 以表型标准差为单位的选择差；截断选择下只取决于保留的比例 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 选择准确度 | accuracy of selection | 选择所依据的指标与育种值之间的相关；按个体表型选择时等于遗传力的平方根 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 世代间隔 | generation interval | 子代出生时亲本的平均年龄；每年的遗传进展等于每代的进展除以它 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 实现遗传力 | realized heritability | 多代选择中累积选择响应对累积选择差的回归斜率 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 对照系 | control line | 与选择系在相同环境中维持、但不加选择的品系，用以扣除环境变化造成的趋势 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 双向选择 | two-way selection | 从同一基础群体出发分别向上、向下选择两个系，以二者之差衡量响应的实验设计 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| Robertson–Price 恒等式 | Robertson–Price identity | 选择差等于性状与相对适合度之间的协方差 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 选择第二定理 | secondary theorem of selection | 性状的进化响应等于性状与相对适合度之间的加性遗传协方差，不需要关于选择如何作用于表型的模型 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 选择极限 | selection limit | 长期选择下响应停止时性状均值所达到的水平；在有限群体中取决于有效群体大小与选择强度之积 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 突变方差 | mutational variance | 每代由新突变引入的加性遗传方差 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| 突变遗传力 | mutational heritability | 突变方差与环境方差之比，用于比较不同性状与物种的突变输入 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
 
 ## 四 物种与物种形成
 
