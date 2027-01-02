@@ -273,4 +273,4 @@ $$R_\infty = \frac{2N_e\,i\,V_M}{\sigma_P},$$
 
 ---
 
-**上一讲** [Day 059 · 亲属相似性与遗传力估计](day059-resemblance-relatives-heritability-estimation.md) ｜ **下一讲** Day 061 · 多变量进化：Lande 方程与 G 矩阵
+**上一讲** [Day 059 · 亲属相似性与遗传力估计](day059-resemblance-relatives-heritability-estimation.md) ｜ **下一讲** [Day 061 · 多变量进化：Lande 方程与 G 矩阵](day061-multivariate-evolution-lande-g-matrix.md)

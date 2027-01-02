@@ -605,6 +605,18 @@
 | 选择极限 | selection limit | 长期选择下响应停止时性状均值所达到的水平；在有限群体中取决于有效群体大小与选择强度之积 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
 | 突变方差 | mutational variance | 每代由新突变引入的加性遗传方差 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
 | 突变遗传力 | mutational heritability | 突变方差与环境方差之比，用于比较不同性状与物种的突变输入 | [Day 060](lessons/week09/day060-breeders-equation-selection-response.md) |
+| Lande 方程 | Lande equation (multivariate breeder's equation) | 多个性状一代选择的响应等于 G 矩阵与选择梯度向量之积；只有一个性状时回到育种者方程 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| G 矩阵 | G matrix (additive genetic variance–covariance matrix) | 由各性状的加性遗传方差（对角元素）与性状间的加性遗传协方差（非对角元素）组成的矩阵 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| P 矩阵 | P matrix (phenotypic variance–covariance matrix) | 由各性状的表型方差与性状间的表型协方差组成的矩阵 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 遗传相关 | genetic correlation | 两个性状育种值之间的相关系数，来自多效性与连锁不平衡 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 选择梯度 | selection gradient | 相对适合度对各性状的偏回归系数组成的向量，度量保持其余性状不变时的直接选择 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 相关响应 | correlated response | 一个性状由于与受选择的性状遗传相关而发生的进化变化 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 遗传约束 | genetic constraint | 某些性状组合方向上的加性遗传方差很少或为零，使该方向上的选择只产生很小的响应或不产生响应 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 条件可进化性 | conditional evolvability | 其余性状组合被稳定选择保持不变时，沿某一方向的可进化性 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 遗传最小阻力线 | genetic lines of least resistance | G 矩阵中加性遗传方差最大的方向；若 G 矩阵稳定，选择推动的分化倾向于沿此方向发生 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 分化矩阵 | divergence matrix (D matrix) | 群体或物种均值之间的方差–协方差矩阵；只有漂变时其期望与 G 矩阵成比例 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 突变方差–协方差矩阵 | mutational variance–covariance matrix (M matrix) | 每代新突变引入的加性遗传方差与协方差组成的矩阵 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
+| 生态形态 | ecomorph | 栖息于相似微生境、形态与行为相似的一组物种；安乐蜥的同一生态形态在不同岛屿上独立起源 | [Day 061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) |
 
 ## 四 物种与物种形成
 

@@ -4,8 +4,8 @@
   "timezone": "Europe/Dublin",
   "start_date": "2026-11-03",
   "total_days": 182,
-  "last_completed_day": 60,
-  "last_updated": "2027-01-01",
+  "last_completed_day": 61,
+  "last_updated": "2027-01-02",
   "history": [
     {
       "day": 1,
@@ -306,6 +306,11 @@
       "day": 60,
       "date": "2027-01-01",
       "file": "lessons/week09/day060-breeders-equation-selection-response.md"
+    },
+    {
+      "day": 61,
+      "date": "2027-01-02",
+      "file": "lessons/week09/day061-multivariate-evolution-lande-g-matrix.md"
     }
   ]
 }

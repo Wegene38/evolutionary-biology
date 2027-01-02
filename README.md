@@ -46,7 +46,7 @@
 
 ## 学习进度
 
-已发布 **60 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
+已发布 **61 / 182** 讲。完整索引见 [lessons/README.md](lessons/README.md)。
 
 | Day | 日期 | 主题 |
 |---|---|---|
@@ -110,6 +110,7 @@
 | [058](lessons/week09/day058-variance-components-heritability.md) | 2026-12-30 | 方差分解与遗传力 |
 | [059](lessons/week09/day059-resemblance-relatives-heritability-estimation.md) | 2026-12-31 | 亲属相似性与遗传力估计 |
 | [060](lessons/week09/day060-breeders-equation-selection-response.md) | 2027-01-01 | 育种者方程与选择响应 |
+| [061](lessons/week09/day061-multivariate-evolution-lande-g-matrix.md) | 2027-01-02 | 多变量进化：Lande 方程与 G 矩阵 |
 
 ---
 
